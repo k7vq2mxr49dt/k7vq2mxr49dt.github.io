@@ -1,0 +1,1540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Search &amp; Archive — The Nazarenes Transcript Archive</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header" data-pagefind-ignore>
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-kicker">Source-Grounded Static Archive</span>
+        <span class="brand-title">The Nazarenes Podcast Transcripts</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" class="active">Search & Archive</a>
+<a href="dossier.html" class="">Investigative Dossier</a>
+<a href="visuals.html" class="">Notebook Visuals</a>
+        <button id="themeToggle" class="theme-btn" type="button" title="Toggle light/dark mode">Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" data-pagefind-ignore>
+    <section class="hero">
+  <div class="hero-kicker">Client-Side Full-Text Archive · 100% Static &amp; Private</div>
+  <h1>Search Every Word Across 175 Episodes</h1>
+  <p class="hero-sub">
+    Instant full-text search across <strong>1,209,833</strong> verbatim spoken words (150.7 hours of audio).
+    Runs completely in your browser via WebAssembly — zero servers, zero tracking, and direct paragraph-level citations.
+  </p>
+
+  <div class="search-box-wrap">
+    <input id="globalSearch" class="search-input" type="search" placeholder='Search phrases, names, churches, or scripture (press "/" to focus)...' aria-label="Search full transcript archive">
+    <button id="clearSearch" class="btn" type="button">Clear</button>
+  </div>
+
+  <div class="chips">
+    <span class="chips-label">Quick queries:</span>
+    <button type="button" class="chip" data-quick-search="Bob Varga">Bob Varga</button><button type="button" class="chip" data-quick-search="Columbia Station">Columbia Station</button><button type="button" class="chip" data-quick-search="Beverly Hills">Beverly Hills</button><button type="button" class="chip" data-quick-search="Medina">Medina</button><button type="button" class="chip" data-quick-search="Colorado Springs">Colorado Springs</button><button type="button" class="chip" data-quick-search="La Puente">La Puente</button><button type="button" class="chip" data-quick-search="Richmond Hill">Richmond Hill</button><button type="button" class="chip" data-quick-search="West Akron">West Akron</button><button type="button" class="chip" data-quick-search="OMEC">OMEC</button><button type="button" class="chip" data-quick-search="Michael Heiser">Michael Heiser</button><button type="button" class="chip" data-quick-search="idolatry">idolatry</button><button type="button" class="chip" data-quick-search="modalism">modalism</button>
+  </div>
+
+  <div class="facet-bar">
+    <label>
+      <strong>Season:</strong>
+      <select id="facetSeason" class="facet-select">
+        <option value="">All Seasons</option>
+        <option value="Season 1">Season 1 (55)</option>
+        <option value="Season 2">Season 2 (118)</option>
+        <option value="Standalone">Standalone</option>
+      </select>
+    </label>
+    <label>
+      <strong>Congregation / Theme:</strong>
+      <select id="facetTopic" class="facet-select">
+        <option value="">All Topics</option>
+        <option value="Elders / OMEC">Elders / OMEC</option><option value="Beverly Hills">Beverly Hills</option><option value="Toronto / Weston Rd">Toronto / Weston Rd</option><option value="Richmond Hill">Richmond Hill</option><option value="West Akron">West Akron</option><option value="Medina">Medina</option><option value="Colorado Springs">Colorado Springs</option><option value="La Puente">La Puente</option><option value="Columbia Station">Columbia Station</option><option value="Michael Heiser">Michael Heiser</option>
+      </select>
+    </label>
+    <span style="margin-left: auto; font-size: 0.8rem; color: var(--ink-muted);">Tip: Use quotes like <code>"Columbia Station"</code> for exact phrases.</span>
+  </div>
+
+  <div id="searchStatus" class="search-status"></div>
+  <div id="searchResults" class="search-results"></div>
+</section>
+
+<section class="stats-grid">
+  <div class="stat-card"><div class="stat-label">Total Episodes</div><div class="stat-val">175</div><div class="stat-sub">Season 1 (55) &amp; Season 2 (118)</div></div>
+  <div class="stat-card"><div class="stat-label">Spoken Corpus</div><div class="stat-val">1,209,833</div><div class="stat-sub">Verbatim indexed words</div></div>
+  <div class="stat-card"><div class="stat-label">Audio Duration</div><div class="stat-val">150.7 hrs</div><div class="stat-sub">Approx. timestamps on every ¶</div></div>
+  <div class="stat-card"><div class="stat-label">Research Dossier</div><div class="stat-val"><a href="dossier.html">7 Churches</a></div><div class="stat-sub">Leadership &amp; elder quotes verified</div></div>
+</section>
+
+<div class="section-head">
+  <h2>Featured Notebook Visuals</h2>
+  <a href="visuals.html">View all 4 visuals &amp; data charts &rarr;</a>
+</div>
+<div class="visuals-grid">
+  <div class="visual-card">
+  <div class="visual-thumb" data-lightbox-src="visuals/notebook_archive_overview.jpg" data-lightbox-cap="Archive Overview Infographic">
+    <img src="visuals/notebook_archive_overview.jpg" alt="Archive Overview Infographic" loading="lazy">
+  </div>
+  <div class="visual-body">
+    <span class="stat-label">Infographic · 1344×756</span>
+    <h3>Archive Overview Infographic</h3>
+    <p>Editorial visual summarizing the 175-episode, 150.7-hour, 1.21M-word searchable archive.</p>
+  </div>
+</div>
+<div class="visual-card">
+  <div class="visual-thumb" data-lightbox-src="visuals/notebook_dossier_map.jpg" data-lightbox-cap="Leadership &amp; Congregational Critique Map">
+    <img src="visuals/notebook_dossier_map.jpg" alt="Leadership &amp; Congregational Critique Map" loading="lazy">
+  </div>
+  <div class="visual-body">
+    <span class="stat-label">Infographic · 1344×756</span>
+    <h3>Leadership &amp; Congregational Critique Map</h3>
+    <p>Hub-and-spoke visual mapping elder governance themes and the seven itemized congregations.</p>
+  </div>
+</div>
+</div>
+
+<div class="section-head">
+  <h2>Complete Episode Directory</h2>
+  <span id="dirCount" style="font-size: 0.88rem; color: var(--ink-muted);">175 of 175 episodes</span>
+</div>
+
+<div class="ep-controls">
+  <input id="dirSearch" class="search-input" style="padding: 0.55rem 0.85rem; font-size: 0.92rem;" type="search" placeholder="Filter episode titles or numbers...">
+  <select id="dirSeason" class="facet-select">
+    <option value="">All Seasons</option>
+    <option value="Season 1">Season 1</option>
+    <option value="Season 2">Season 2</option>
+    <option value="Standalone">Standalone</option>
+  </select>
+  <select id="dirTopic" class="facet-select">
+    <option value="">All Mentioned Topics</option>
+    <option value="Elders / OMEC">Elders / OMEC</option><option value="Beverly Hills">Beverly Hills</option><option value="Toronto / Weston Rd">Toronto / Weston Rd</option><option value="Richmond Hill">Richmond Hill</option><option value="West Akron">West Akron</option><option value="Medina">Medina</option><option value="Colorado Springs">Colorado Springs</option><option value="La Puente">La Puente</option><option value="Columbia Station">Columbia Station</option><option value="Michael Heiser">Michael Heiser</option>
+  </select>
+</div>
+
+<div class="ep-list">
+  <a class="ep-card" href="episodes/ep-001.html" data-search="ep 001 s01e01 2026-09-02 introduction to the nazarenes" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 001 · S01E01</span>
+    <span>2026-09-02 · 00:11:46</span>
+  </div>
+  <div class="ep-card-title">Introduction to the Nazarenes</div>
+  <div class="ep-card-top"><span>1,707 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-002.html" data-search="ep 002 s01e02 2026-09-02 what is salvation and where does faith come from?" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 002 · S01E02</span>
+    <span>2026-09-02 · 00:28:55</span>
+  </div>
+  <div class="ep-card-title">What is salvation and where does faith come from?</div>
+  <div class="ep-card-top"><span>3,523 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-003.html" data-search="ep 003 s01e03 2026-09-03 romans 8:30 the process of salvation" data-season="Season 1" data-topics="|Toronto / Weston Rd|">
+  <div class="ep-card-top">
+    <span>EP 003 · S01E03</span>
+    <span>2026-09-03 · 00:34:30</span>
+  </div>
+  <div class="ep-card-title">Romans 8:30 the process of Salvation</div>
+  <div class="ep-card-top"><span>4,590 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span></div>
+</a><a class="ep-card" href="episodes/ep-004.html" data-search="ep 004 s01e04 2026-09-03 luke 17 how to increase our faith" data-season="Season 1" data-topics="|Toronto / Weston Rd|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 004 · S01E04</span>
+    <span>2026-09-03 · 00:44:51</span>
+  </div>
+  <div class="ep-card-title">Luke 17 How to increase our faith</div>
+  <div class="ep-card-top"><span>6,952 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-005.html" data-search="ep 005 s01e05 2026-09-03 how does the blood of jesus save us" data-season="Season 1" data-topics="|Toronto / Weston Rd|West Akron|">
+  <div class="ep-card-top">
+    <span>EP 005 · S01E05</span>
+    <span>2026-09-03 · 01:07:49</span>
+  </div>
+  <div class="ep-card-title">How does the blood of Jesus save us</div>
+  <div class="ep-card-top"><span>9,515 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span><span class="tag">West Akron</span></div>
+</a><a class="ep-card" href="episodes/ep-006.html" data-search="ep 006 s01e06 2026-09-03 luke 21 the last days and judas" data-season="Season 1" data-topics="|Toronto / Weston Rd|West Akron|">
+  <div class="ep-card-top">
+    <span>EP 006 · S01E06</span>
+    <span>2026-09-03 · 01:07:49</span>
+  </div>
+  <div class="ep-card-title">Luke 21 the last days and Judas</div>
+  <div class="ep-card-top"><span>9,531 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span><span class="tag">West Akron</span></div>
+</a><a class="ep-card" href="episodes/ep-007.html" data-search="ep 007 s01e07 2026-09-03 luke 22 jesus and the sword" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 007 · S01E07</span>
+    <span>2026-09-03 · 00:33:49</span>
+  </div>
+  <div class="ep-card-title">Luke 22 Jesus and the sword</div>
+  <div class="ep-card-top"><span>4,461 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-008.html" data-search="ep 008 s01 2026-09-03 from unbelief to a son of god, the journey" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 008 · S01</span>
+    <span>2026-09-03 · 00:43:09</span>
+  </div>
+  <div class="ep-card-title">From unbelief to a son of God, the journey</div>
+  <div class="ep-card-top"><span>5,502 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-009.html" data-search="ep 009 s01e08 2026-09-03 first corinthians 11 what is communion in passover" data-season="Season 1" data-topics="|West Akron|La Puente|">
+  <div class="ep-card-top">
+    <span>EP 009 · S01E08</span>
+    <span>2026-09-03 · 00:48:29</span>
+  </div>
+  <div class="ep-card-title">first Corinthians 11 what is communion in Passover</div>
+  <div class="ep-card-top"><span>5,790 words</span></div>
+  <div class="ep-tags"><span class="tag">West Akron</span><span class="tag">La Puente</span></div>
+</a><a class="ep-card" href="episodes/ep-010.html" data-search="ep 010 s01e09 2026-09-03 the voice of the lord and his call" data-season="Season 1" data-topics="|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 010 · S01E09</span>
+    <span>2026-09-03 · 00:42:36</span>
+  </div>
+  <div class="ep-card-title">The Voice of the Lord and his call</div>
+  <div class="ep-card-top"><span>5,430 words</span></div>
+  <div class="ep-tags"><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-011.html" data-search="ep 011 s01e10 2026-09-03 what do the spring feast mean to us" data-season="Season 1" data-topics="|Toronto / Weston Rd|La Puente|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 011 · S01E10</span>
+    <span>2026-09-03 · 01:10:03</span>
+  </div>
+  <div class="ep-card-title">What do the spring feast mean to us</div>
+  <div class="ep-card-top"><span>9,422 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span><span class="tag">La Puente</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-012.html" data-search="ep 012 s01e11 2026-09-03 the four spring feasts of the lord" data-season="Season 1" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 012 · S01E11</span>
+    <span>2026-09-03 · 00:42:51</span>
+  </div>
+  <div class="ep-card-title">The four spring feasts of the Lord</div>
+  <div class="ep-card-top"><span>5,551 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-013.html" data-search="ep 013 s01e12 2026-09-03 hebrews 5 verse seven, did jesus fear death" data-season="Season 1" data-topics="|Elders / OMEC|West Akron|">
+  <div class="ep-card-top">
+    <span>EP 013 · S01E12</span>
+    <span>2026-09-03 · 01:11:21</span>
+  </div>
+  <div class="ep-card-title">Hebrews 5 verse seven, did Jesus fear death</div>
+  <div class="ep-card-top"><span>9,871 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">West Akron</span></div>
+</a><a class="ep-card" href="episodes/ep-014.html" data-search="ep 014 s01e13 2026-09-03 john 13 part one" data-season="Season 1" data-topics="|Elders / OMEC|West Akron|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 014 · S01E13</span>
+    <span>2026-09-03 · 00:55:56</span>
+  </div>
+  <div class="ep-card-title">John 13 part one</div>
+  <div class="ep-card-top"><span>6,583 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">West Akron</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-015.html" data-search="ep 015 s01e14 2026-09-03 john 13 part two" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 015 · S01E14</span>
+    <span>2026-09-03 · 00:46:15</span>
+  </div>
+  <div class="ep-card-title">John 13 part two</div>
+  <div class="ep-card-top"><span>6,632 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-016.html" data-search="ep 016 s01e15 2026-09-03 john 13 jesus washes the disciples feet" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 016 · S01E15</span>
+    <span>2026-09-03 · 00:33:04</span>
+  </div>
+  <div class="ep-card-title">John 13 Jesus washes the disciples feet</div>
+  <div class="ep-card-top"><span>4,633 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-017.html" data-search="ep 017 s01e16 2026-09-03 the first exodus and the old testament" data-season="Season 1" data-topics="|Elders / OMEC|La Puente|">
+  <div class="ep-card-top">
+    <span>EP 017 · S01E16</span>
+    <span>2026-09-03 · 00:48:45</span>
+  </div>
+  <div class="ep-card-title">The first Exodus and the Old Testament</div>
+  <div class="ep-card-top"><span>6,326 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">La Puente</span></div>
+</a><a class="ep-card" href="episodes/ep-018.html" data-search="ep 018 s01e17 2026-09-03 the first passover and exodus" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 018 · S01E17</span>
+    <span>2026-09-03 · 00:44:31</span>
+  </div>
+  <div class="ep-card-title">The first Passover and Exodus</div>
+  <div class="ep-card-top"><span>6,103 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-019.html" data-search="ep 019 s01e18 2026-09-03 psalm 31 and 41 judas and his betrayal" data-season="Season 1" data-topics="|Toronto / Weston Rd|">
+  <div class="ep-card-top">
+    <span>EP 019 · S01E18</span>
+    <span>2026-09-03 · 00:49:28</span>
+  </div>
+  <div class="ep-card-title">Psalm 31 and 41 Judas and his betrayal</div>
+  <div class="ep-card-top"><span>6,509 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span></div>
+</a><a class="ep-card" href="episodes/ep-020.html" data-search="ep 020 s01e19 2026-09-03 psalm 69 judas betrayed jesus" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 020 · S01E19</span>
+    <span>2026-09-03 · 00:33:31</span>
+  </div>
+  <div class="ep-card-title">Psalm 69 Judas betrayed Jesus</div>
+  <div class="ep-card-top"><span>4,729 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-021.html" data-search="ep 021 s01e20 2026-09-03 psalm 109 judas betrayed jesus" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 021 · S01E20</span>
+    <span>2026-09-03 · 00:25:34</span>
+  </div>
+  <div class="ep-card-title">Psalm 109 Judas betrayed Jesus</div>
+  <div class="ep-card-top"><span>3,628 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-022.html" data-search="ep 022 s01e21 2026-09-03 gethsemane part one" data-season="Season 1" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 022 · S01E21</span>
+    <span>2026-09-03 · 01:12:23</span>
+  </div>
+  <div class="ep-card-title">Gethsemane part one</div>
+  <div class="ep-card-top"><span>10,018 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-023.html" data-search="ep 023 s01e22 2026-09-03 gethsemane part two" data-season="Season 1" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 023 · S01E22</span>
+    <span>2026-09-03 · 01:00:34</span>
+  </div>
+  <div class="ep-card-title">Gethsemane part two</div>
+  <div class="ep-card-top"><span>8,806 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-024.html" data-search="ep 024 s01e23 2026-09-03 gethsemane part three" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 024 · S01E23</span>
+    <span>2026-09-03 · 00:29:12</span>
+  </div>
+  <div class="ep-card-title">Gethsemane part three</div>
+  <div class="ep-card-top"><span>4,317 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-025.html" data-search="ep 025 s01e24 2026-09-03 john chapter 17" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 025 · S01E24</span>
+    <span>2026-09-03 · 00:34:47</span>
+  </div>
+  <div class="ep-card-title">John chapter 17</div>
+  <div class="ep-card-top"><span>5,000 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-026.html" data-search="ep 026 s01e25 2026-09-03 john 13 the devil sifts the disciples" data-season="Season 1" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 026 · S01E25</span>
+    <span>2026-09-03 · 01:07:06</span>
+  </div>
+  <div class="ep-card-title">John 13 the devil sifts the disciples</div>
+  <div class="ep-card-top"><span>9,824 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-027.html" data-search="ep 027 s01e26 2026-09-03 john 14 the holy spirit" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 027 · S01E26</span>
+    <span>2026-09-03 · 00:50:28</span>
+  </div>
+  <div class="ep-card-title">John 14 the Holy Spirit</div>
+  <div class="ep-card-top"><span>7,393 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-028.html" data-search="ep 028 s01e27 2026-09-03 john 15 who are the nazarene’s" data-season="Season 1" data-topics="|Elders / OMEC|La Puente|">
+  <div class="ep-card-top">
+    <span>EP 028 · S01E27</span>
+    <span>2026-09-03 · 00:41:16</span>
+  </div>
+  <div class="ep-card-title">John 15 who are the Nazarene’s</div>
+  <div class="ep-card-top"><span>6,079 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">La Puente</span></div>
+</a><a class="ep-card" href="episodes/ep-029.html" data-search="ep 029 s01e28 2026-09-03 the arrest of jesus part one" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 029 · S01E28</span>
+    <span>2026-09-03 · 00:29:38</span>
+  </div>
+  <div class="ep-card-title">The arrest of Jesus part one</div>
+  <div class="ep-card-top"><span>4,430 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-030.html" data-search="ep 030 s01e29 2026-09-03 the arrest of jesus, part two" data-season="Season 1" data-topics="|Beverly Hills|">
+  <div class="ep-card-top">
+    <span>EP 030 · S01E29</span>
+    <span>2026-09-03 · 00:24:54</span>
+  </div>
+  <div class="ep-card-title">The arrest of Jesus, part two</div>
+  <div class="ep-card-top"><span>3,686 words</span></div>
+  <div class="ep-tags"><span class="tag">Beverly Hills</span></div>
+</a><a class="ep-card" href="episodes/ep-031.html" data-search="ep 031 s01e30 2026-09-03 the arrest of jesus, part three" data-season="Season 1" data-topics="|Elders / OMEC|Medina|">
+  <div class="ep-card-top">
+    <span>EP 031 · S01E30</span>
+    <span>2026-09-03 · 00:32:57</span>
+  </div>
+  <div class="ep-card-title">The arrest of Jesus, part three</div>
+  <div class="ep-card-top"><span>4,678 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Medina</span></div>
+</a><a class="ep-card" href="episodes/ep-032.html" data-search="ep 032 s01e31 2026-09-03 the arrest of jesus, part four" data-season="Season 1" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 032 · S01E31</span>
+    <span>2026-09-03 · 00:20:19</span>
+  </div>
+  <div class="ep-card-title">The arrest of Jesus, part four</div>
+  <div class="ep-card-top"><span>3,111 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-033.html" data-search="ep 033 s01e32 2026-09-03 john 18 the trial of jesus" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 033 · S01E32</span>
+    <span>2026-09-03 · 00:47:34</span>
+  </div>
+  <div class="ep-card-title">John 18 the trial of Jesus</div>
+  <div class="ep-card-top"><span>6,691 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-034.html" data-search="ep 034 s01e33 2026-09-03 jesus before the high priest" data-season="Season 1" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 034 · S01E33</span>
+    <span>2026-09-03 · 01:03:10</span>
+  </div>
+  <div class="ep-card-title">Jesus before the high priest</div>
+  <div class="ep-card-top"><span>9,033 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-035.html" data-search="ep 035 s01e34 2026-09-03 how does the lamb of god take away the sins of the world?" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 035 · S01E34</span>
+    <span>2026-09-03 · 00:31:32</span>
+  </div>
+  <div class="ep-card-title">How does the Lamb of God take away the sins of the world?</div>
+  <div class="ep-card-top"><span>4,435 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-036.html" data-search="ep 036 s01e35 2026-09-03 proverbs 8 the preexistence of christ" data-season="Season 1" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 036 · S01E35</span>
+    <span>2026-09-03 · 00:55:40</span>
+  </div>
+  <div class="ep-card-title">Proverbs 8 the preexistence of Christ</div>
+  <div class="ep-card-top"><span>7,711 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-037.html" data-search="ep 037 s01e36 2026-09-03 matthew 27 barabbas released" data-season="Season 1" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 037 · S01E36</span>
+    <span>2026-09-03 · 00:37:28</span>
+  </div>
+  <div class="ep-card-title">Matthew 27 Barabbas released</div>
+  <div class="ep-card-top"><span>5,339 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-038.html" data-search="ep 038 s01e37 2026-09-03 psalm 2 the world rages against the messiah" data-season="Season 1" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 038 · S01E37</span>
+    <span>2026-09-03 · 00:35:34</span>
+  </div>
+  <div class="ep-card-title">Psalm 2 the world rages against the Messiah</div>
+  <div class="ep-card-top"><span>4,954 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-039.html" data-search="ep 039 s01e38 2026-09-03 mark 15 and luke 23 pilate and herod" data-season="Season 1" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 039 · S01E38</span>
+    <span>2026-09-03 · 00:40:52</span>
+  </div>
+  <div class="ep-card-title">Mark 15 and Luke 23 Pilate and Herod</div>
+  <div class="ep-card-top"><span>6,046 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-040.html" data-search="ep 040 s01e39 2026-09-03 john 18 jesus and pilate part one" data-season="Season 1" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 040 · S01E39</span>
+    <span>2026-09-03 · 00:50:16</span>
+  </div>
+  <div class="ep-card-title">John 18 Jesus and Pilate part one</div>
+  <div class="ep-card-top"><span>7,101 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-041.html" data-search="ep 041 s01e40 2026-09-03 john 19 jesus and pilate part two" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 041 · S01E40</span>
+    <span>2026-09-03 · 00:16:47</span>
+  </div>
+  <div class="ep-card-title">John 19 Jesus and Pilate part two</div>
+  <div class="ep-card-top"><span>2,272 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-042.html" data-search="ep 042 s01e41 2026-09-03 john 19 jesus and pilate part three" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 042 · S01E41</span>
+    <span>2026-09-03 · 00:15:04</span>
+  </div>
+  <div class="ep-card-title">John 19 Jesus and Pilate part three</div>
+  <div class="ep-card-top"><span>1,870 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-043.html" data-search="ep 043 s01e42 2026-09-03 psalm eight the son of man" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 043 · S01E42</span>
+    <span>2026-09-03 · 00:29:03</span>
+  </div>
+  <div class="ep-card-title">Psalm eight the Son of Man</div>
+  <div class="ep-card-top"><span>4,044 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-044.html" data-search="ep 044 s01e43 2026-09-03 psalm 16 the messiah saw no corruption" data-season="Season 1" data-topics="|Toronto / Weston Rd|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 044 · S01E43</span>
+    <span>2026-09-03 · 00:42:01</span>
+  </div>
+  <div class="ep-card-title">Psalm 16 the Messiah saw no corruption</div>
+  <div class="ep-card-top"><span>5,770 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-045.html" data-search="ep 045 s01e44 2026-09-03 psalm 91 the messiah and the devil" data-season="Season 1" data-topics="|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 045 · S01E44</span>
+    <span>2026-09-03 · 00:46:07</span>
+  </div>
+  <div class="ep-card-title">Psalm 91 the Messiah and the devil</div>
+  <div class="ep-card-top"><span>6,339 words</span></div>
+  <div class="ep-tags"><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-046.html" data-search="ep 046 s01e45 2026-09-03 psalm 72 and zachariah 12 the messiah is pierced" data-season="Season 1" data-topics="|Elders / OMEC|Toronto / Weston Rd|">
+  <div class="ep-card-top">
+    <span>EP 046 · S01E45</span>
+    <span>2026-09-03 · 00:40:59</span>
+  </div>
+  <div class="ep-card-title">Psalm 72 and Zachariah 12 the Messiah is pierced</div>
+  <div class="ep-card-top"><span>6,572 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Toronto / Weston Rd</span></div>
+</a><a class="ep-card" href="episodes/ep-047.html" data-search="ep 047 s01e46 2026-09-03 psalm 45 the marriage of the lamb and the cross" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 047 · S01E46</span>
+    <span>2026-09-03 · 00:25:13</span>
+  </div>
+  <div class="ep-card-title">Psalm 45 the marriage of the Lamb and the cross</div>
+  <div class="ep-card-top"><span>3,196 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-048.html" data-search="ep 048 s01e47 2026-09-03 zachariah 3 the branch and the cross" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 048 · S01E47</span>
+    <span>2026-09-03 · 00:36:07</span>
+  </div>
+  <div class="ep-card-title">Zachariah 3 the BRANCH and the cross</div>
+  <div class="ep-card-top"><span>5,258 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-049.html" data-search="ep 049 s01e48 2026-09-03 psalm 34 the cross and ecclesiastes 12 solomon’s testimony" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 049 · S01E48</span>
+    <span>2026-09-03 · 00:46:57</span>
+  </div>
+  <div class="ep-card-title">Psalm 34 the cross and Ecclesiastes 12 Solomon’s testimony</div>
+  <div class="ep-card-top"><span>6,351 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-050.html" data-search="ep 050 s01e49 2026-09-03 ecclesiastes 8 solomon on death and resurrection" data-season="Season 1" data-topics="|Toronto / Weston Rd|">
+  <div class="ep-card-top">
+    <span>EP 050 · S01E49</span>
+    <span>2026-09-03 · 00:39:02</span>
+  </div>
+  <div class="ep-card-title">Ecclesiastes 8 Solomon on death and resurrection</div>
+  <div class="ep-card-top"><span>5,641 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span></div>
+</a><a class="ep-card" href="episodes/ep-051.html" data-search="ep 051 s01e50 2026-09-03 psalm 22 christ and the cross" data-season="Season 1" data-topics="|West Akron|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 051 · S01E50</span>
+    <span>2026-09-03 · 00:28:18</span>
+  </div>
+  <div class="ep-card-title">Psalm 22 Christ and the Cross</div>
+  <div class="ep-card-top"><span>3,727 words</span></div>
+  <div class="ep-tags"><span class="tag">West Akron</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-052.html" data-search="ep 052 s01e51 2026-09-03 psalm 22 christ and the cross part two" data-season="Season 1" data-topics="|West Akron|Medina|">
+  <div class="ep-card-top">
+    <span>EP 052 · S01E51</span>
+    <span>2026-09-03 · 00:32:45</span>
+  </div>
+  <div class="ep-card-title">Psalm 22 Christ and the cross part two</div>
+  <div class="ep-card-top"><span>4,534 words</span></div>
+  <div class="ep-tags"><span class="tag">West Akron</span><span class="tag">Medina</span></div>
+</a><a class="ep-card" href="episodes/ep-053.html" data-search="ep 053 s01e52 2026-09-03 psalm 23 christ and the grave" data-season="Season 1" data-topics="|Elders / OMEC|Beverly Hills|West Akron|Medina|Colorado Springs|">
+  <div class="ep-card-top">
+    <span>EP 053 · S01E52</span>
+    <span>2026-09-03 · 00:47:50</span>
+  </div>
+  <div class="ep-card-title">Psalm 23 Christ and the grave</div>
+  <div class="ep-card-top"><span>6,740 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Beverly Hills</span><span class="tag">West Akron</span><span class="tag">Medina</span></div>
+</a><a class="ep-card" href="episodes/ep-054.html" data-search="ep 054 s01e53 2026-09-03 psalm 24 christ and his ascension" data-season="Season 1" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 054 · S01E53</span>
+    <span>2026-09-03 · 00:42:50</span>
+  </div>
+  <div class="ep-card-title">Psalm 24 Christ and his Ascension</div>
+  <div class="ep-card-top"><span>5,110 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-055.html" data-search="ep 055 s02e01 2026-09-04 how are we crucified with christ" data-season="Season 2" data-topics="|La Puente|">
+  <div class="ep-card-top">
+    <span>EP 055 · S02E01</span>
+    <span>2026-09-04 · 00:37:58</span>
+  </div>
+  <div class="ep-card-title">How are we crucified with Christ</div>
+  <div class="ep-card-top"><span>4,592 words</span></div>
+  <div class="ep-tags"><span class="tag">La Puente</span></div>
+</a><a class="ep-card" href="episodes/ep-056.html" data-search="ep 056 s02e02 2026-09-05 jesus on the cross and the second exodus" data-season="Season 2" data-topics="|Medina|">
+  <div class="ep-card-top">
+    <span>EP 056 · S02E02</span>
+    <span>2026-09-05 · 01:01:25</span>
+  </div>
+  <div class="ep-card-title">Jesus on the cross and the second exodus</div>
+  <div class="ep-card-top"><span>8,286 words</span></div>
+  <div class="ep-tags"><span class="tag">Medina</span></div>
+</a><a class="ep-card" href="episodes/ep-057.html" data-search="ep 057 s02e03 2026-09-07 if jesus takes our place on the cross, how are we crucified with christ?" data-season="Season 2" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 057 · S02E03</span>
+    <span>2026-09-07 · 00:52:39</span>
+  </div>
+  <div class="ep-card-title">If Jesus takes our place on the cross, how are we crucified with Christ?</div>
+  <div class="ep-card-top"><span>6,716 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-058.html" data-search="ep 058 s02e04 2026-09-08 biblical definition of mercy, grace, and adoption" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 058 · S02E04</span>
+    <span>2026-09-08 · 00:49:50</span>
+  </div>
+  <div class="ep-card-title">Biblical definition of mercy, grace, and adoption</div>
+  <div class="ep-card-top"><span>7,191 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-059.html" data-search="ep 059 s01e54 2026-09-09 hebrews chapter 2, and a little history of the columbia station church" data-season="Season 1" data-topics="|Elders / OMEC|Beverly Hills|Columbia Station|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 059 · S01E54</span>
+    <span>2026-09-09 · 01:08:24</span>
+  </div>
+  <div class="ep-card-title">Hebrews chapter 2, and a little history of the Columbia Station Church</div>
+  <div class="ep-card-top"><span>10,330 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Beverly Hills</span><span class="tag">Columbia Station</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-060.html" data-search="ep 060 s02e05 2026-09-09 what is the gospel of the cross?" data-season="Season 2" data-topics="|West Akron|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 060 · S02E05</span>
+    <span>2026-09-09 · 00:52:23</span>
+  </div>
+  <div class="ep-card-title">What is the gospel of the cross?</div>
+  <div class="ep-card-top"><span>7,052 words</span></div>
+  <div class="ep-tags"><span class="tag">West Akron</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-061.html" data-search="ep 061 s02e06 2026-09-10 how are we crucified and dead with christ part two" data-season="Season 2" data-topics="|Toronto / Weston Rd|West Akron|">
+  <div class="ep-card-top">
+    <span>EP 061 · S02E06</span>
+    <span>2026-09-10 · 01:03:37</span>
+  </div>
+  <div class="ep-card-title">How are we crucified and dead with Christ part two</div>
+  <div class="ep-card-top"><span>8,874 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span><span class="tag">West Akron</span></div>
+</a><a class="ep-card" href="episodes/ep-062.html" data-search="ep 062 s02e07 2026-09-10 how are we crucified and dead with christ part two" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 062 · S02E07</span>
+    <span>2026-09-10 · 00:40:25</span>
+  </div>
+  <div class="ep-card-title">How are we crucified and dead with Christ part two</div>
+  <div class="ep-card-top"><span>5,801 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-063.html" data-search="ep 063 s02e08 2026-09-11 jesus christ is grace" data-season="Season 2" data-topics="|Medina|La Puente|">
+  <div class="ep-card-top">
+    <span>EP 063 · S02E08</span>
+    <span>2026-09-11 · 00:59:38</span>
+  </div>
+  <div class="ep-card-title">Jesus Christ is Grace</div>
+  <div class="ep-card-top"><span>8,492 words</span></div>
+  <div class="ep-tags"><span class="tag">Medina</span><span class="tag">La Puente</span></div>
+</a><a class="ep-card" href="episodes/ep-064.html" data-search="ep 064 s02e09 2026-09-11 jesus christ is grace part two" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 064 · S02E09</span>
+    <span>2026-09-11 · 00:55:55</span>
+  </div>
+  <div class="ep-card-title">Jesus Christ is Grace part two</div>
+  <div class="ep-card-top"><span>8,092 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-065.html" data-search="ep 065 s02e10 2026-09-14 jesus christ is grace part three" data-season="Season 2" data-topics="|Elders / OMEC|Toronto / Weston Rd|Medina|">
+  <div class="ep-card-top">
+    <span>EP 065 · S02E10</span>
+    <span>2026-09-14 · 01:04:58</span>
+  </div>
+  <div class="ep-card-title">Jesus Christ is Grace part three</div>
+  <div class="ep-card-top"><span>9,197 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Toronto / Weston Rd</span><span class="tag">Medina</span></div>
+</a><a class="ep-card" href="episodes/ep-066.html" data-search="ep 066 s02e11 2026-09-14 jesus christ is grace part four" data-season="Season 2" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 066 · S02E11</span>
+    <span>2026-09-14 · 00:52:04</span>
+  </div>
+  <div class="ep-card-title">Jesus Christ is Grace part four</div>
+  <div class="ep-card-top"><span>7,598 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-067.html" data-search="ep 067 s02e12 2026-09-15 jesus christ is grace part five" data-season="Season 2" data-topics="|Elders / OMEC|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 067 · S02E12</span>
+    <span>2026-09-15 · 01:15:01</span>
+  </div>
+  <div class="ep-card-title">Jesus Christ is Grace part five</div>
+  <div class="ep-card-top"><span>10,759 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-068.html" data-search="ep 068 s02e13 2026-09-16 does god harden our hearts?" data-season="Season 2" data-topics="|Toronto / Weston Rd|">
+  <div class="ep-card-top">
+    <span>EP 068 · S02E13</span>
+    <span>2026-09-16 · 00:39:52</span>
+  </div>
+  <div class="ep-card-title">Does God harden our hearts?</div>
+  <div class="ep-card-top"><span>5,496 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span></div>
+</a><a class="ep-card" href="episodes/ep-069.html" data-search="ep 069 s02e14 2026-09-16 does god harden our heart part two" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 069 · S02E14</span>
+    <span>2026-09-16 · 00:37:14</span>
+  </div>
+  <div class="ep-card-title">Does God harden our heart part two</div>
+  <div class="ep-card-top"><span>5,374 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-070.html" data-search="ep 070 s02e15 2026-09-17 who blinds our minds to the gospel of the cross" data-season="Season 2" data-topics="|Toronto / Weston Rd|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 070 · S02E15</span>
+    <span>2026-09-17 · 00:49:44</span>
+  </div>
+  <div class="ep-card-title">Who blinds our minds to the gospel of the cross</div>
+  <div class="ep-card-top"><span>7,131 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-071.html" data-search="ep 071 s02e16 2026-09-17 what is unbelief?" data-season="Season 2" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 071 · S02E16</span>
+    <span>2026-09-17 · 00:50:44</span>
+  </div>
+  <div class="ep-card-title">What is unbelief?</div>
+  <div class="ep-card-top"><span>7,054 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-072.html" data-search="ep 072 s02e17 2026-09-22 jesus, the messiah and the holy spirit in the old testament" data-season="Season 2" data-topics="|Elders / OMEC|La Puente|">
+  <div class="ep-card-top">
+    <span>EP 072 · S02E17</span>
+    <span>2026-09-22 · 00:51:58</span>
+  </div>
+  <div class="ep-card-title">Jesus, the Messiah and the Holy Spirit in the Old Testament</div>
+  <div class="ep-card-top"><span>7,261 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">La Puente</span></div>
+</a><a class="ep-card" href="episodes/ep-073.html" data-search="ep 073 s02e18 2026-09-22 jesus and the holy ghost in the gospels" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 073 · S02E18</span>
+    <span>2026-09-22 · 00:34:43</span>
+  </div>
+  <div class="ep-card-title">Jesus and the Holy Ghost in the gospels</div>
+  <div class="ep-card-top"><span>4,405 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-074.html" data-search="ep 074 s02e19 2026-09-22 the risen jesus and the holy ghost" data-season="Season 2" data-topics="|West Akron|">
+  <div class="ep-card-top">
+    <span>EP 074 · S02E19</span>
+    <span>2026-09-22 · 00:47:47</span>
+  </div>
+  <div class="ep-card-title">The risen Jesus and the Holy Ghost</div>
+  <div class="ep-card-top"><span>6,767 words</span></div>
+  <div class="ep-tags"><span class="tag">West Akron</span></div>
+</a><a class="ep-card" href="episodes/ep-075.html" data-search="ep 075 s02e20 2026-09-23 jesus is the treasure" data-season="Season 2" data-topics="|Toronto / Weston Rd|West Akron|">
+  <div class="ep-card-top">
+    <span>EP 075 · S02E20</span>
+    <span>2026-09-23 · 01:02:37</span>
+  </div>
+  <div class="ep-card-title">Jesus is the treasure</div>
+  <div class="ep-card-top"><span>7,896 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span><span class="tag">West Akron</span></div>
+</a><a class="ep-card" href="episodes/ep-076.html" data-search="ep 076 s02e21 2026-09-24 the mystery of the cross why was it hidden in the hebrew scriptures?" data-season="Season 2" data-topics="|Toronto / Weston Rd|">
+  <div class="ep-card-top">
+    <span>EP 076 · S02E21</span>
+    <span>2026-09-24 · 01:07:10</span>
+  </div>
+  <div class="ep-card-title">The mystery of the Cross why was it hidden in the Hebrew scriptures?</div>
+  <div class="ep-card-top"><span>9,598 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span></div>
+</a><a class="ep-card" href="episodes/ep-077.html" data-search="ep 077 s02e22 2026-09-24 paul and the gospel of the cross" data-season="Season 2" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 077 · S02E22</span>
+    <span>2026-09-24 · 00:31:05</span>
+  </div>
+  <div class="ep-card-title">Paul and the Gospel of the Cross</div>
+  <div class="ep-card-top"><span>4,410 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-078.html" data-search="ep 078 s02e23 2026-09-25 paul crucified with christ" data-season="Season 2" data-topics="|Elders / OMEC|Toronto / Weston Rd|Medina|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 078 · S02E23</span>
+    <span>2026-09-25 · 00:54:18</span>
+  </div>
+  <div class="ep-card-title">Paul crucified with Christ</div>
+  <div class="ep-card-top"><span>7,537 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Toronto / Weston Rd</span><span class="tag">Medina</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-079.html" data-search="ep 079 s02e24 2026-09-26 they couldn’t kill jesus if they tried, and they did try" data-season="Season 2" data-topics="|Elders / OMEC|West Akron|">
+  <div class="ep-card-top">
+    <span>EP 079 · S02E24</span>
+    <span>2026-09-26 · 00:45:17</span>
+  </div>
+  <div class="ep-card-title">They couldn’t kill Jesus if they tried, and they did try</div>
+  <div class="ep-card-top"><span>6,118 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">West Akron</span></div>
+</a><a class="ep-card" href="episodes/ep-080.html" data-search="ep 080 s02e25 2026-09-29 he who knew no sin" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 080 · S02E25</span>
+    <span>2026-09-29 · 01:02:56</span>
+  </div>
+  <div class="ep-card-title">He who knew no sin</div>
+  <div class="ep-card-top"><span>8,354 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-081.html" data-search="ep 081 s02e26 2026-09-29 what is the difference between eternal and immortal?" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 081 · S02E26</span>
+    <span>2026-09-29 · 01:07:34</span>
+  </div>
+  <div class="ep-card-title">What is the difference between eternal and immortal?</div>
+  <div class="ep-card-top"><span>8,610 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-082.html" data-search="ep 082 s02e27 2026-09-30 the way the truth and the life" data-season="Season 2" data-topics="|Toronto / Weston Rd|">
+  <div class="ep-card-top">
+    <span>EP 082 · S02E27</span>
+    <span>2026-09-30 · 01:19:20</span>
+  </div>
+  <div class="ep-card-title">The Way the Truth and the Life</div>
+  <div class="ep-card-top"><span>10,292 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span></div>
+</a><a class="ep-card" href="episodes/ep-083.html" data-search="ep 083 s02e28 2026-09-30 the way the truth and the life part two" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 083 · S02E28</span>
+    <span>2026-09-30 · 00:50:22</span>
+  </div>
+  <div class="ep-card-title">The Way the Truth and the Life part two</div>
+  <div class="ep-card-top"><span>6,971 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-084.html" data-search="ep 084 s02e29 2026-10-02 what is death" data-season="Season 2" data-topics="|Toronto / Weston Rd|">
+  <div class="ep-card-top">
+    <span>EP 084 · S02E29</span>
+    <span>2026-10-02 · 00:59:54</span>
+  </div>
+  <div class="ep-card-title">What is death</div>
+  <div class="ep-card-top"><span>8,115 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span></div>
+</a><a class="ep-card" href="episodes/ep-085.html" data-search="ep 085 s02e30 2026-10-03 what is death part two" data-season="Season 2" data-topics="|Elders / OMEC|Colorado Springs|">
+  <div class="ep-card-top">
+    <span>EP 085 · S02E30</span>
+    <span>2026-10-03 · 01:16:38</span>
+  </div>
+  <div class="ep-card-title">What is death part two</div>
+  <div class="ep-card-top"><span>10,116 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Colorado Springs</span></div>
+</a><a class="ep-card" href="episodes/ep-086.html" data-search="ep 086 s02e31 2026-10-05 the seed of the woman and the gift of god" data-season="Season 2" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 086 · S02E31</span>
+    <span>2026-10-05 · 01:05:55</span>
+  </div>
+  <div class="ep-card-title">The Seed of the woman and the Gift of God</div>
+  <div class="ep-card-top"><span>9,221 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-087.html" data-search="ep 087 s02e32 2026-10-08 what is justification?" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 087 · S02E32</span>
+    <span>2026-10-08 · 01:18:40</span>
+  </div>
+  <div class="ep-card-title">What is justification?</div>
+  <div class="ep-card-top"><span>9,714 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-088.html" data-search="ep 088 s02e33 2026-10-09 the blood of christ" data-season="Season 2" data-topics="|Elders / OMEC|West Akron|">
+  <div class="ep-card-top">
+    <span>EP 088 · S02E33</span>
+    <span>2026-10-09 · 01:19:44</span>
+  </div>
+  <div class="ep-card-title">The blood of Christ</div>
+  <div class="ep-card-top"><span>9,940 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">West Akron</span></div>
+</a><a class="ep-card" href="episodes/ep-089.html" data-search="ep 089 s02e34 2026-10-12 what is the cross?" data-season="Season 2" data-topics="|Elders / OMEC|Toronto / Weston Rd|Richmond Hill|Medina|">
+  <div class="ep-card-top">
+    <span>EP 089 · S02E34</span>
+    <span>2026-10-12 · 00:40:08</span>
+  </div>
+  <div class="ep-card-title">What is the Cross?</div>
+  <div class="ep-card-top"><span>5,227 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Toronto / Weston Rd</span><span class="tag">Richmond Hill</span><span class="tag">Medina</span></div>
+</a><a class="ep-card" href="episodes/ep-090.html" data-search="ep 090 s02e35 2026-10-12 what does it mean to be in and with christ?" data-season="Season 2" data-topics="|Elders / OMEC|Toronto / Weston Rd|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 090 · S02E35</span>
+    <span>2026-10-12 · 00:57:52</span>
+  </div>
+  <div class="ep-card-title">What does it mean to be in and with Christ?</div>
+  <div class="ep-card-top"><span>8,063 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Toronto / Weston Rd</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-091.html" data-search="ep 091 s02e36 2026-10-13 what is corruption?" data-season="Season 2" data-topics="|Elders / OMEC|Toronto / Weston Rd|">
+  <div class="ep-card-top">
+    <span>EP 091 · S02E36</span>
+    <span>2026-10-13 · 00:50:45</span>
+  </div>
+  <div class="ep-card-title">What is corruption?</div>
+  <div class="ep-card-top"><span>6,675 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Toronto / Weston Rd</span></div>
+</a><a class="ep-card" href="episodes/ep-092.html" data-search="ep 092 s02e37 2026-10-14 what is the similitude and form of god?" data-season="Season 2" data-topics="|Elders / OMEC|Medina|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 092 · S02E37</span>
+    <span>2026-10-14 · 01:08:16</span>
+  </div>
+  <div class="ep-card-title">What is the similitude and form of God?</div>
+  <div class="ep-card-top"><span>9,060 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Medina</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-093.html" data-search="ep 093 s02e38 2026-10-15 what does the word cup refer to in scripture?" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 093 · S02E38</span>
+    <span>2026-10-15 · 00:36:11</span>
+  </div>
+  <div class="ep-card-title">What does the word cup refer to in scripture?</div>
+  <div class="ep-card-top"><span>5,301 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-094.html" data-search="ep 094 s02e39 2026-10-15 the cup part two" data-season="Season 2" data-topics="|Elders / OMEC|Toronto / Weston Rd|">
+  <div class="ep-card-top">
+    <span>EP 094 · S02E39</span>
+    <span>2026-10-15 · 00:40:46</span>
+  </div>
+  <div class="ep-card-title">The cup part two</div>
+  <div class="ep-card-top"><span>6,047 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Toronto / Weston Rd</span></div>
+</a><a class="ep-card" href="episodes/ep-095.html" data-search="ep 095 e40 2026-10-15 god’s wrath" data-season="Standalone" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 095 · E40</span>
+    <span>2026-10-15 · 00:56:22</span>
+  </div>
+  <div class="ep-card-title">God’s wrath</div>
+  <div class="ep-card-top"><span>7,898 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-096.html" data-search="ep 096 s02e40 2026-10-16 the wrath of god is separation from christ" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 096 · S02E40</span>
+    <span>2026-10-16 · 01:17:50</span>
+  </div>
+  <div class="ep-card-title">The wrath of God is separation from Christ</div>
+  <div class="ep-card-top"><span>10,613 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-097.html" data-search="ep 097 s02e41 2026-10-16 the introduction to the crucifixion part one" data-season="Season 2" data-topics="|Toronto / Weston Rd|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 097 · S02E41</span>
+    <span>2026-10-16 · 00:47:45</span>
+  </div>
+  <div class="ep-card-title">The introduction to the crucifixion part one</div>
+  <div class="ep-card-top"><span>6,700 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-098.html" data-search="ep 098 s02e42 2026-10-16 the introduction to the crucifixion part two" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 098 · S02E42</span>
+    <span>2026-10-16 · 00:54:10</span>
+  </div>
+  <div class="ep-card-title">The introduction to the crucifixion part two</div>
+  <div class="ep-card-top"><span>6,903 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-099.html" data-search="ep 099 s02e43 2026-10-18 the victory song of jesus, you have to hear this!!! psalm 115" data-season="Season 2" data-topics="|West Akron|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 099 · S02E43</span>
+    <span>2026-10-18 · 00:57:06</span>
+  </div>
+  <div class="ep-card-title">The victory song of Jesus, you have to hear this!!! Psalm 115</div>
+  <div class="ep-card-top"><span>7,223 words</span></div>
+  <div class="ep-tags"><span class="tag">West Akron</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-100.html" data-search="ep 100 s02e44 2026-10-18 the victory song of jesus psalm 116, part two" data-season="Season 2" data-topics="|West Akron|">
+  <div class="ep-card-top">
+    <span>EP 100 · S02E44</span>
+    <span>2026-10-18 · 00:54:10</span>
+  </div>
+  <div class="ep-card-title">The victory song of Jesus Psalm 116, part two</div>
+  <div class="ep-card-top"><span>6,483 words</span></div>
+  <div class="ep-tags"><span class="tag">West Akron</span></div>
+</a><a class="ep-card" href="episodes/ep-101.html" data-search="ep 101 s02e45 2026-10-19 the victory song of jesus, part three, psalm 117" data-season="Season 2" data-topics="|Elders / OMEC|Beverly Hills|">
+  <div class="ep-card-top">
+    <span>EP 101 · S02E45</span>
+    <span>2026-10-19 · 00:50:26</span>
+  </div>
+  <div class="ep-card-title">The victory song of Jesus, part three, Psalm 117</div>
+  <div class="ep-card-top"><span>7,107 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Beverly Hills</span></div>
+</a><a class="ep-card" href="episodes/ep-102.html" data-search="ep 102 s02e46 2026-10-19 the victory song of jesus psalm 118, part four" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 102 · S02E46</span>
+    <span>2026-10-19 · 01:00:37</span>
+  </div>
+  <div class="ep-card-title">The victory song of Jesus Psalm 118, part four</div>
+  <div class="ep-card-top"><span>8,103 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-103.html" data-search="ep 103 s02e47 2026-10-22 the curse and blessing in the garden of eden" data-season="Season 2" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 103 · S02E47</span>
+    <span>2026-10-22 · 00:40:04</span>
+  </div>
+  <div class="ep-card-title">The curse and blessing in the garden of Eden</div>
+  <div class="ep-card-top"><span>5,095 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-104.html" data-search="ep 104 s02e48 2026-10-22 genesis chapter 5, the birth of noah" data-season="Season 2" data-topics="|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 104 · S02E48</span>
+    <span>2026-10-22 · 00:47:14</span>
+  </div>
+  <div class="ep-card-title">Genesis chapter 5, the birth of Noah</div>
+  <div class="ep-card-top"><span>5,853 words</span></div>
+  <div class="ep-tags"><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-105.html" data-search="ep 105 s02e49 2026-10-22 the seed of the woman and the seed of satan" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 105 · S02E49</span>
+    <span>2026-10-22 · 00:42:07</span>
+  </div>
+  <div class="ep-card-title">The seed of the Woman and the seed of Satan</div>
+  <div class="ep-card-top"><span>5,491 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-106.html" data-search="ep 106 s02e50 2026-10-22 the seed of the woman and the seed of satan part two" data-season="Season 2" data-topics="|Toronto / Weston Rd|">
+  <div class="ep-card-top">
+    <span>EP 106 · S02E50</span>
+    <span>2026-10-22 · 00:21:01</span>
+  </div>
+  <div class="ep-card-title">The seed of the Woman and the seed of Satan part two</div>
+  <div class="ep-card-top"><span>2,824 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span></div>
+</a><a class="ep-card" href="episodes/ep-107.html" data-search="ep 107 s02e51 2026-10-23 the keys of the house of david and of death and hell" data-season="Season 2" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 107 · S02E51</span>
+    <span>2026-10-23 · 00:53:03</span>
+  </div>
+  <div class="ep-card-title">The keys of the house of David and of death and Hell</div>
+  <div class="ep-card-top"><span>6,597 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-108.html" data-search="ep 108 s02e52 2026-10-27 the devil and his angels, and false teaching in the church, jude chapter 1" data-season="Season 2" data-topics="|Elders / OMEC|West Akron|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 108 · S02E52</span>
+    <span>2026-10-27 · 01:12:45</span>
+  </div>
+  <div class="ep-card-title">The devil and his angels, and false teaching in the church, Jude chapter 1</div>
+  <div class="ep-card-top"><span>9,856 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">West Akron</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-109.html" data-search="ep 109 s02e53 2026-10-27 jesus and the demons" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 109 · S02E53</span>
+    <span>2026-10-27 · 00:44:29</span>
+  </div>
+  <div class="ep-card-title">Jesus and the demons</div>
+  <div class="ep-card-top"><span>6,739 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-110.html" data-search="ep 110 e54 2026-10-28 jesus, our champion in the wilderness with the devil" data-season="Standalone" data-topics="|Elders / OMEC|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 110 · E54</span>
+    <span>2026-10-28 · 00:52:04</span>
+  </div>
+  <div class="ep-card-title">Jesus, our champion in the wilderness with the devil</div>
+  <div class="ep-card-top"><span>6,841 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-111.html" data-search="ep 111 s02e55 2026-10-28 jesus, our champion part two" data-season="Season 2" data-topics="|Elders / OMEC|Colorado Springs|">
+  <div class="ep-card-top">
+    <span>EP 111 · S02E55</span>
+    <span>2026-10-28 · 00:47:06</span>
+  </div>
+  <div class="ep-card-title">Jesus, our champion part two</div>
+  <div class="ep-card-top"><span>6,140 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Colorado Springs</span></div>
+</a><a class="ep-card" href="episodes/ep-112.html" data-search="ep 112 s02e56 2026-10-29 the great red dragon, who is he in the old testament?" data-season="Season 2" data-topics="|Elders / OMEC|West Akron|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 112 · S02E56</span>
+    <span>2026-10-29 · 01:04:38</span>
+  </div>
+  <div class="ep-card-title">The great red Dragon, who is he in the Old Testament?</div>
+  <div class="ep-card-top"><span>8,988 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">West Akron</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-113.html" data-search="ep 113 s02e57 2026-10-30 drako the dragon" data-season="Season 2" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 113 · S02E57</span>
+    <span>2026-10-30 · 00:22:22</span>
+  </div>
+  <div class="ep-card-title">Drako the dragon</div>
+  <div class="ep-card-top"><span>2,822 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-114.html" data-search="ep 114 s02e58 2026-10-30 drako the dragon part two" data-season="Season 2" data-topics="|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 114 · S02E58</span>
+    <span>2026-10-30 · 00:20:15</span>
+  </div>
+  <div class="ep-card-title">Drako the dragon part two</div>
+  <div class="ep-card-top"><span>2,947 words</span></div>
+  <div class="ep-tags"><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-115.html" data-search="ep 115 s02e59 2026-10-31 the old serpent from the beginning" data-season="Season 2" data-topics="|Elders / OMEC|Toronto / Weston Rd|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 115 · S02E59</span>
+    <span>2026-10-31 · 01:22:49</span>
+  </div>
+  <div class="ep-card-title">The old serpent from the beginning</div>
+  <div class="ep-card-top"><span>10,931 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Toronto / Weston Rd</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-116.html" data-search="ep 116 s02e60 2026-10-31 leviathan, the king of pride job chapter 41" data-season="Season 2" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 116 · S02E60</span>
+    <span>2026-10-31 · 01:12:43</span>
+  </div>
+  <div class="ep-card-title">Leviathan, the king of pride Job chapter 41</div>
+  <div class="ep-card-top"><span>8,867 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-117.html" data-search="ep 117 s02e61 2026-11-02 the war of the lamb and the dragon" data-season="Season 2" data-topics="|Colorado Springs|">
+  <div class="ep-card-top">
+    <span>EP 117 · S02E61</span>
+    <span>2026-11-02 · 01:02:54</span>
+  </div>
+  <div class="ep-card-title">The war of the lamb and the dragon</div>
+  <div class="ep-card-top"><span>6,976 words</span></div>
+  <div class="ep-tags"><span class="tag">Colorado Springs</span></div>
+</a><a class="ep-card" href="episodes/ep-118.html" data-search="ep 118 s02 2026-11-02 chronology of the book of ezekiel and the king  of tyre" data-season="Season 2" data-topics="|Elders / OMEC|West Akron|">
+  <div class="ep-card-top">
+    <span>EP 118 · S02</span>
+    <span>2026-11-02 · 01:06:56</span>
+  </div>
+  <div class="ep-card-title">Chronology of the book of Ezekiel and the king  of Tyre</div>
+  <div class="ep-card-top"><span>8,545 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">West Akron</span></div>
+</a><a class="ep-card" href="episodes/ep-119.html" data-search="ep 119 s02e62 2026-11-02 ezekiel chapter 26, the devil says aha" data-season="Season 2" data-topics="|Elders / OMEC|Toronto / Weston Rd|West Akron|Colorado Springs|">
+  <div class="ep-card-top">
+    <span>EP 119 · S02E62</span>
+    <span>2026-11-02 · 00:50:15</span>
+  </div>
+  <div class="ep-card-title">Ezekiel chapter 26, the devil says aha</div>
+  <div class="ep-card-top"><span>6,725 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Toronto / Weston Rd</span><span class="tag">West Akron</span><span class="tag">Colorado Springs</span></div>
+</a><a class="ep-card" href="episodes/ep-120.html" data-search="ep 120 s02e63 2026-11-03 the devil in his wisdom, meet christ, who is wisdom on the cross, ezekiel chapter 27" data-season="Season 2" data-topics="|Beverly Hills|Colorado Springs|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 120 · S02E63</span>
+    <span>2026-11-03 · 00:46:33</span>
+  </div>
+  <div class="ep-card-title">The devil in his wisdom, meet Christ, who is wisdom on the cross, Ezekiel chapter 27</div>
+  <div class="ep-card-top"><span>5,987 words</span></div>
+  <div class="ep-tags"><span class="tag">Beverly Hills</span><span class="tag">Colorado Springs</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-121.html" data-search="ep 121 s02e64 2026-11-03 the covering cherub versus the everlasting arms, ezekiel chapter 28" data-season="Season 2" data-topics="|Elders / OMEC|Beverly Hills|Colorado Springs|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 121 · S02E64</span>
+    <span>2026-11-03 · 01:00:14</span>
+  </div>
+  <div class="ep-card-title">The covering cherub versus the everlasting arms, Ezekiel chapter 28</div>
+  <div class="ep-card-top"><span>7,668 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Beverly Hills</span><span class="tag">Colorado Springs</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-122.html" data-search="ep 122 s02e65 2026-11-04 who is jesus and why did jesus have to die?" data-season="Season 2" data-topics="|Colorado Springs|">
+  <div class="ep-card-top">
+    <span>EP 122 · S02E65</span>
+    <span>2026-11-04 · 01:19:13</span>
+  </div>
+  <div class="ep-card-title">Who is Jesus and why did Jesus have to die?</div>
+  <div class="ep-card-top"><span>10,071 words</span></div>
+  <div class="ep-tags"><span class="tag">Colorado Springs</span></div>
+</a><a class="ep-card" href="episodes/ep-123.html" data-search="ep 123 s02e66 2026-11-05 the dragon and the messiah, ezekiel chapter 29" data-season="Season 2" data-topics="|West Akron|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 123 · S02E66</span>
+    <span>2026-11-05 · 01:01:18</span>
+  </div>
+  <div class="ep-card-title">The dragon and the Messiah, Ezekiel chapter 29</div>
+  <div class="ep-card-top"><span>8,549 words</span></div>
+  <div class="ep-tags"><span class="tag">West Akron</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-124.html" data-search="ep 124 s02e67 2026-11-07 what is man that thou art mindful of him?" data-season="Season 2" data-topics="|Elders / OMEC|Toronto / Weston Rd|West Akron|">
+  <div class="ep-card-top">
+    <span>EP 124 · S02E67</span>
+    <span>2026-11-07 · 01:24:39</span>
+  </div>
+  <div class="ep-card-title">What is Man that thou art mindful of him?</div>
+  <div class="ep-card-top"><span>10,849 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Toronto / Weston Rd</span><span class="tag">West Akron</span></div>
+</a><a class="ep-card" href="episodes/ep-125.html" data-search="ep 125 s02e68 2026-11-08 crucified with christ" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 125 · S02E68</span>
+    <span>2026-11-08 · 00:39:18</span>
+  </div>
+  <div class="ep-card-title">Crucified with Christ</div>
+  <div class="ep-card-top"><span>5,073 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-126.html" data-search="ep 126 s02e69 2026-11-08 what is the true gospel of christ?" data-season="Season 2" data-topics="|Toronto / Weston Rd|Richmond Hill|Medina|">
+  <div class="ep-card-top">
+    <span>EP 126 · S02E69</span>
+    <span>2026-11-08 · 01:23:35</span>
+  </div>
+  <div class="ep-card-title">What is the true gospel of Christ?</div>
+  <div class="ep-card-top"><span>10,061 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span><span class="tag">Richmond Hill</span><span class="tag">Medina</span></div>
+</a><a class="ep-card" href="episodes/ep-127.html" data-search="ep 127 s02e70 2026-11-10 how to know, and do, and teach the gospel of christ" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 127 · S02E70</span>
+    <span>2026-11-10 · 01:23:45</span>
+  </div>
+  <div class="ep-card-title">How to know, and do, and teach the Gospel of Christ</div>
+  <div class="ep-card-top"><span>11,545 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-128.html" data-search="ep 128 s02e71 2026-11-11 living the gospel of christ, part two" data-season="Season 2" data-topics="|Elders / OMEC|Medina|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 128 · S02E71</span>
+    <span>2026-11-11 · 01:33:08</span>
+  </div>
+  <div class="ep-card-title">Living the Gospel of Christ, part two</div>
+  <div class="ep-card-top"><span>13,024 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Medina</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-129.html" data-search="ep 129 s02e72 2026-11-11 ezekiel chapter 30 and the mark of the beast 666" data-season="Season 2" data-topics="|Colorado Springs|">
+  <div class="ep-card-top">
+    <span>EP 129 · S02E72</span>
+    <span>2026-11-11 · 00:52:55</span>
+  </div>
+  <div class="ep-card-title">Ezekiel chapter 30 and the mark of the beast 666</div>
+  <div class="ep-card-top"><span>7,412 words</span></div>
+  <div class="ep-tags"><span class="tag">Colorado Springs</span></div>
+</a><a class="ep-card" href="episodes/ep-130.html" data-search="ep 130 s02e73 2026-11-12 what is worship and how are we supposed to worship?" data-season="Season 2" data-topics="|Colorado Springs|">
+  <div class="ep-card-top">
+    <span>EP 130 · S02E73</span>
+    <span>2026-11-12 · 01:02:40</span>
+  </div>
+  <div class="ep-card-title">What is worship and how are we supposed to worship?</div>
+  <div class="ep-card-top"><span>8,674 words</span></div>
+  <div class="ep-tags"><span class="tag">Colorado Springs</span></div>
+</a><a class="ep-card" href="episodes/ep-131.html" data-search="ep 131 s02e74 2026-11-14 wake up, pay attention to what’s happening" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 131 · S02E74</span>
+    <span>2026-11-14 · 00:32:08</span>
+  </div>
+  <div class="ep-card-title">Wake up, pay attention to what’s happening</div>
+  <div class="ep-card-top"><span>4,417 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-132.html" data-search="ep 132 s02e75 2026-11-16 christ crucified matthew chapter 27" data-season="Season 2" data-topics="|Elders / OMEC|Toronto / Weston Rd|Medina|">
+  <div class="ep-card-top">
+    <span>EP 132 · S02E75</span>
+    <span>2026-11-16 · 01:16:42</span>
+  </div>
+  <div class="ep-card-title">Christ crucified Matthew chapter 27</div>
+  <div class="ep-card-top"><span>10,432 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Toronto / Weston Rd</span><span class="tag">Medina</span></div>
+</a><a class="ep-card" href="episodes/ep-133.html" data-search="ep 133 s02e76 2026-11-17 christ crucified, mark chapter 15" data-season="Season 2" data-topics="|Elders / OMEC|Colorado Springs|La Puente|Columbia Station|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 133 · S02E76</span>
+    <span>2026-11-17 · 00:52:54</span>
+  </div>
+  <div class="ep-card-title">Christ crucified, Mark chapter 15</div>
+  <div class="ep-card-top"><span>7,416 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Colorado Springs</span><span class="tag">La Puente</span><span class="tag">Columbia Station</span></div>
+</a><a class="ep-card" href="episodes/ep-134.html" data-search="ep 134 s02e77 2026-11-17 the new testament predates the old testament, luke chapter 23" data-season="Season 2" data-topics="|Colorado Springs|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 134 · S02E77</span>
+    <span>2026-11-17 · 00:43:32</span>
+  </div>
+  <div class="ep-card-title">The New Testament predates the Old Testament, Luke chapter 23</div>
+  <div class="ep-card-top"><span>5,947 words</span></div>
+  <div class="ep-tags"><span class="tag">Colorado Springs</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-135.html" data-search="ep 135 s02e78 2026-11-18 christ crucified john chapter 19" data-season="Season 2" data-topics="|Toronto / Weston Rd|Medina|">
+  <div class="ep-card-top">
+    <span>EP 135 · S02E78</span>
+    <span>2026-11-18 · 01:04:40</span>
+  </div>
+  <div class="ep-card-title">Christ crucified John chapter 19</div>
+  <div class="ep-card-top"><span>8,922 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span><span class="tag">Medina</span></div>
+</a><a class="ep-card" href="episodes/ep-136.html" data-search="ep 136 s02e79 2026-11-18 jesus is a gardener in a garden" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 136 · S02E79</span>
+    <span>2026-11-18 · 00:56:39</span>
+  </div>
+  <div class="ep-card-title">Jesus is a gardener in a garden</div>
+  <div class="ep-card-top"><span>6,540 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-137.html" data-search="ep 137 s02e80 2026-11-20 the miracle of the hebrew bible, old testament" data-season="Season 2" data-topics="|Colorado Springs|">
+  <div class="ep-card-top">
+    <span>EP 137 · S02E80</span>
+    <span>2026-11-20 · 00:56:46</span>
+  </div>
+  <div class="ep-card-title">The miracle of the Hebrew Bible, Old Testament</div>
+  <div class="ep-card-top"><span>7,494 words</span></div>
+  <div class="ep-tags"><span class="tag">Colorado Springs</span></div>
+</a><a class="ep-card" href="episodes/ep-138.html" data-search="ep 138 s02e81 2026-11-21 the book of the prophet hosea, a book like no other" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 138 · S02E81</span>
+    <span>2026-11-21 · 00:39:27</span>
+  </div>
+  <div class="ep-card-title">The book of the prophet Hosea, a book like no other</div>
+  <div class="ep-card-top"><span>4,447 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-139.html" data-search="ep 139 s02e82 2026-11-23 hosea chapter 1, the gospel in the old testament" data-season="Season 2" data-topics="|Beverly Hills|Toronto / Weston Rd|Medina|">
+  <div class="ep-card-top">
+    <span>EP 139 · S02E82</span>
+    <span>2026-11-23 · 01:01:28</span>
+  </div>
+  <div class="ep-card-title">Hosea chapter 1, the Gospel in the Old Testament</div>
+  <div class="ep-card-top"><span>8,033 words</span></div>
+  <div class="ep-tags"><span class="tag">Beverly Hills</span><span class="tag">Toronto / Weston Rd</span><span class="tag">Medina</span></div>
+</a><a class="ep-card" href="episodes/ep-140.html" data-search="ep 140 s02e83 2026-11-23 hosea chapter 2 and 3 the lord god as the bridegroom" data-season="Season 2" data-topics="|Medina|">
+  <div class="ep-card-top">
+    <span>EP 140 · S02E83</span>
+    <span>2026-11-23 · 00:40:28</span>
+  </div>
+  <div class="ep-card-title">Hosea chapter 2 and 3 the Lord God as the bridegroom</div>
+  <div class="ep-card-top"><span>5,293 words</span></div>
+  <div class="ep-tags"><span class="tag">Medina</span></div>
+</a><a class="ep-card" href="episodes/ep-141.html" data-search="ep 141 s02e84 2026-11-24 hosea chapter 4, 5, and 6, ephraim the prodigal son" data-season="Season 2" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 141 · S02E84</span>
+    <span>2026-11-24 · 01:10:31</span>
+  </div>
+  <div class="ep-card-title">Hosea chapter 4, 5, and 6, Ephraim the prodigal son</div>
+  <div class="ep-card-top"><span>9,429 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-142.html" data-search="ep 142 s02e85 2026-11-24 hosea chapters 7-10 bethel vs beth-aven" data-season="Season 2" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 142 · S02E85</span>
+    <span>2026-11-24 · 00:46:03</span>
+  </div>
+  <div class="ep-card-title">Hosea chapters 7-10 Bethel vs Beth-Aven</div>
+  <div class="ep-card-top"><span>6,382 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-143.html" data-search="ep 143 s02e86 2026-11-25 hosea chapter 11 and 12 the trinity in hosea" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 143 · S02E86</span>
+    <span>2026-11-25 · 01:05:24</span>
+  </div>
+  <div class="ep-card-title">Hosea chapter 11 and 12 the Trinity in Hosea</div>
+  <div class="ep-card-top"><span>8,429 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-144.html" data-search="ep 144 s02e87 2026-11-25 hosea chapter 13 jesus destroys death by dying" data-season="Season 2" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 144 · S02E87</span>
+    <span>2026-11-25 · 00:45:13</span>
+  </div>
+  <div class="ep-card-title">Hosea chapter 13 Jesus destroys death by dying</div>
+  <div class="ep-card-top"><span>5,625 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-145.html" data-search="ep 145 s02e88 2026-11-25 hosea chapter 14 the prodigal son returns to the father’s house" data-season="Season 2" data-topics="|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 145 · S02E88</span>
+    <span>2026-11-25 · 00:26:51</span>
+  </div>
+  <div class="ep-card-title">Hosea chapter 14 the prodigal son returns to the Father’s house</div>
+  <div class="ep-card-top"><span>3,658 words</span></div>
+  <div class="ep-tags"><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-146.html" data-search="ep 146 s02e89 2026-11-26 the bible current events and world war iii" data-season="Season 2" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 146 · S02E89</span>
+    <span>2026-11-26 · 01:10:46</span>
+  </div>
+  <div class="ep-card-title">The Bible current events and World War III</div>
+  <div class="ep-card-top"><span>8,503 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-147.html" data-search="ep 147 s02e90 2026-11-30 the prophet hosea in the new testament" data-season="Season 2" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 147 · S02E90</span>
+    <span>2026-11-30 · 01:09:43</span>
+  </div>
+  <div class="ep-card-title">The prophet Hosea in the New Testament</div>
+  <div class="ep-card-top"><span>9,310 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-148.html" data-search="ep 148 s02e91 2026-11-30 romans, chapter 9, who is israel?" data-season="Season 2" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 148 · S02E91</span>
+    <span>2026-11-30 · 01:01:51</span>
+  </div>
+  <div class="ep-card-title">Romans, chapter 9, who is Israel?</div>
+  <div class="ep-card-top"><span>8,246 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-149.html" data-search="ep 149 s02e92 2026-12-01 romans chapter 10, how israel is saved" data-season="Season 2" data-topics="|Elders / OMEC|Colorado Springs|">
+  <div class="ep-card-top">
+    <span>EP 149 · S02E92</span>
+    <span>2026-12-01 · 01:00:30</span>
+  </div>
+  <div class="ep-card-title">Romans chapter 10, how Israel is saved</div>
+  <div class="ep-card-top"><span>7,424 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Colorado Springs</span></div>
+</a><a class="ep-card" href="episodes/ep-150.html" data-search="ep 150 s02e93 2026-12-01 romans, chapter 11, the tree of life" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 150 · S02E93</span>
+    <span>2026-12-01 · 01:00:11</span>
+  </div>
+  <div class="ep-card-title">Romans, chapter 11, the tree of life</div>
+  <div class="ep-card-top"><span>7,723 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-151.html" data-search="ep 151 s02e94 2026-12-02 all israel saved" data-season="Season 2" data-topics="|Elders / OMEC|Colorado Springs|">
+  <div class="ep-card-top">
+    <span>EP 151 · S02E94</span>
+    <span>2026-12-02 · 01:02:28</span>
+  </div>
+  <div class="ep-card-title">All Israel saved</div>
+  <div class="ep-card-top"><span>7,604 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Colorado Springs</span></div>
+</a><a class="ep-card" href="episodes/ep-152.html" data-search="ep 152 s02e95 2026-12-02 ai and the image of the beast revelation chapter 13" data-season="Season 2" data-topics="|Elders / OMEC|West Akron|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 152 · S02E95</span>
+    <span>2026-12-02 · 01:02:55</span>
+  </div>
+  <div class="ep-card-title">AI and the image of the beast Revelation chapter 13</div>
+  <div class="ep-card-top"><span>7,784 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">West Akron</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-153.html" data-search="ep 153 s02e96 2026-12-03 the two false messiah’s, christianity, judaism, and islam" data-season="Season 2" data-topics="|Toronto / Weston Rd|Medina|La Puente|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 153 · S02E96</span>
+    <span>2026-12-03 · 00:48:02</span>
+  </div>
+  <div class="ep-card-title">The two false Messiah’s, Christianity, Judaism, and Islam</div>
+  <div class="ep-card-top"><span>5,862 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span><span class="tag">Medina</span><span class="tag">La Puente</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-154.html" data-search="ep 154 s02e97 2026-12-07 what is the head covering?" data-season="Season 2" data-topics="|Beverly Hills|Toronto / Weston Rd|Medina|Colorado Springs|">
+  <div class="ep-card-top">
+    <span>EP 154 · S02E97</span>
+    <span>2026-12-07 · 01:01:21</span>
+  </div>
+  <div class="ep-card-title">What is the head covering?</div>
+  <div class="ep-card-top"><span>7,914 words</span></div>
+  <div class="ep-tags"><span class="tag">Beverly Hills</span><span class="tag">Toronto / Weston Rd</span><span class="tag">Medina</span><span class="tag">Colorado Springs</span></div>
+</a><a class="ep-card" href="episodes/ep-155.html" data-search="ep 155 s02e98 2026-12-07 what is truth, the truth is not common sense" data-season="Season 2" data-topics="|Toronto / Weston Rd|Medina|Colorado Springs|">
+  <div class="ep-card-top">
+    <span>EP 155 · S02E98</span>
+    <span>2026-12-07 · 00:44:34</span>
+  </div>
+  <div class="ep-card-title">What is Truth, the Truth is not common sense</div>
+  <div class="ep-card-top"><span>5,306 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span><span class="tag">Medina</span><span class="tag">Colorado Springs</span></div>
+</a><a class="ep-card" href="episodes/ep-156.html" data-search="ep 156 s02e99 2026-12-08 zachariah chapter 1, the angel of the lord and the carpenter" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 156 · S02E99</span>
+    <span>2026-12-08 · 00:53:37</span>
+  </div>
+  <div class="ep-card-title">Zachariah chapter 1, the angel of the Lord and the Carpenter</div>
+  <div class="ep-card-top"><span>6,781 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-157.html" data-search="ep 157 s02e100 2026-12-08 zachariah chapter 2, jehovah sends jehovah" data-season="Season 2" data-topics="|Elders / OMEC|Medina|Colorado Springs|">
+  <div class="ep-card-top">
+    <span>EP 157 · S02E100</span>
+    <span>2026-12-08 · 00:55:01</span>
+  </div>
+  <div class="ep-card-title">Zachariah chapter 2, Jehovah sends Jehovah</div>
+  <div class="ep-card-top"><span>7,635 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Medina</span><span class="tag">Colorado Springs</span></div>
+</a><a class="ep-card" href="episodes/ep-158.html" data-search="ep 158 s02e101 2026-12-09 zachariah chapter 3, the branch the christ" data-season="Season 2" data-topics="|Elders / OMEC|West Akron|Medina|Colorado Springs|">
+  <div class="ep-card-top">
+    <span>EP 158 · S02E101</span>
+    <span>2026-12-09 · 01:14:57</span>
+  </div>
+  <div class="ep-card-title">Zachariah chapter 3, the Branch the Christ</div>
+  <div class="ep-card-top"><span>9,454 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">West Akron</span><span class="tag">Medina</span><span class="tag">Colorado Springs</span></div>
+</a><a class="ep-card" href="episodes/ep-159.html" data-search="ep 159 s02e102 2026-12-09 zachariah chapter 4, the two anointed ones, the two witnesses" data-season="Season 2" data-topics="|Medina|">
+  <div class="ep-card-top">
+    <span>EP 159 · S02E102</span>
+    <span>2026-12-09 · 00:45:20</span>
+  </div>
+  <div class="ep-card-title">Zachariah chapter 4, the two anointed ones, the two witnesses</div>
+  <div class="ep-card-top"><span>5,666 words</span></div>
+  <div class="ep-tags"><span class="tag">Medina</span></div>
+</a><a class="ep-card" href="episodes/ep-160.html" data-search="ep 160 s02e103 2026-12-10 zachariah chapter 5, the devil’s house in shinar" data-season="Season 2" data-topics="|Elders / OMEC|West Akron|Colorado Springs|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 160 · S02E103</span>
+    <span>2026-12-10 · 01:06:53</span>
+  </div>
+  <div class="ep-card-title">Zachariah chapter 5, the Devil’s house in Shinar</div>
+  <div class="ep-card-top"><span>8,294 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">West Akron</span><span class="tag">Colorado Springs</span><span class="tag">Michael Heiser</span></div>
+</a><a class="ep-card" href="episodes/ep-161.html" data-search="ep 161 s02e104 2026-12-10 zachariah chapter 6, behold the man" data-season="Season 2" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 161 · S02E104</span>
+    <span>2026-12-10 · 00:53:13</span>
+  </div>
+  <div class="ep-card-title">Zachariah chapter 6, Behold the Man</div>
+  <div class="ep-card-top"><span>6,934 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-162.html" data-search="ep 162 s02e105 2026-12-11 zachariah chapter 7 and 8, what and who is zion?" data-season="Season 2" data-topics="|Toronto / Weston Rd|">
+  <div class="ep-card-top">
+    <span>EP 162 · S02E105</span>
+    <span>2026-12-11 · 01:01:47</span>
+  </div>
+  <div class="ep-card-title">Zachariah chapter 7 and 8, what and who is Zion?</div>
+  <div class="ep-card-top"><span>8,580 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span></div>
+</a><a class="ep-card" href="episodes/ep-163.html" data-search="ep 163 s02e106 2026-12-11 zachariah chapter 9, behold the king" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 163 · S02E106</span>
+    <span>2026-12-11 · 00:42:01</span>
+  </div>
+  <div class="ep-card-title">Zachariah chapter 9, behold the King</div>
+  <div class="ep-card-top"><span>5,423 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-164.html" data-search="ep 164 s02e107 2026-12-12 zachariah chapter 10, the good shepherd and the second exodus" data-season="Season 2" data-topics="|Medina|">
+  <div class="ep-card-top">
+    <span>EP 164 · S02E107</span>
+    <span>2026-12-12 · 00:53:24</span>
+  </div>
+  <div class="ep-card-title">Zachariah chapter 10, the Good Shepherd and the second Exodus</div>
+  <div class="ep-card-top"><span>7,114 words</span></div>
+  <div class="ep-tags"><span class="tag">Medina</span></div>
+</a><a class="ep-card" href="episodes/ep-165.html" data-search="ep 165 s02e108 2026-12-12 zachariah chapter 11, the idol shepherd, the beast" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 165 · S02E108</span>
+    <span>2026-12-12 · 00:52:08</span>
+  </div>
+  <div class="ep-card-title">Zachariah chapter 11, the Idol Shepherd, the Beast</div>
+  <div class="ep-card-top"><span>6,178 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-166.html" data-search="ep 166 s02e109 2026-12-12 the prophets, daniel and zachariah, who is the antichrist and where does he come from?" data-season="Season 2" data-topics="|Toronto / Weston Rd|West Akron|">
+  <div class="ep-card-top">
+    <span>EP 166 · S02E109</span>
+    <span>2026-12-12 · 01:03:20</span>
+  </div>
+  <div class="ep-card-title">The prophets, Daniel and Zachariah, who is the antichrist and where does he come from?</div>
+  <div class="ep-card-top"><span>7,833 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span><span class="tag">West Akron</span></div>
+</a><a class="ep-card" href="episodes/ep-167.html" data-search="ep 167 s02e110 2026-12-14 first corinthians chapter 13, who and what is charity" data-season="Season 2" data-topics="|Elders / OMEC|Beverly Hills|Toronto / Weston Rd|Richmond Hill|Medina|La Puente|Michael Heiser|">
+  <div class="ep-card-top">
+    <span>EP 167 · S02E110</span>
+    <span>2026-12-14 · 01:15:45</span>
+  </div>
+  <div class="ep-card-title">First Corinthians chapter 13, who and what is Charity</div>
+  <div class="ep-card-top"><span>9,375 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Beverly Hills</span><span class="tag">Toronto / Weston Rd</span><span class="tag">Richmond Hill</span></div>
+</a><a class="ep-card" href="episodes/ep-168.html" data-search="ep 168 s02e111 2026-12-14 micah chapter 4, the tower of the flock, the lamb of god" data-season="Season 2" data-topics="|Elders / OMEC|">
+  <div class="ep-card-top">
+    <span>EP 168 · S02E111</span>
+    <span>2026-12-14 · 00:44:33</span>
+  </div>
+  <div class="ep-card-title">Micah chapter 4, the tower of the flock, the Lamb of God</div>
+  <div class="ep-card-top"><span>5,797 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span></div>
+</a><a class="ep-card" href="episodes/ep-169.html" data-search="ep 169 s02e112 2026-12-14 micah chapter 5, the tower of the flock, the lamb of god" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 169 · S02E112</span>
+    <span>2026-12-14 · 00:26:12</span>
+  </div>
+  <div class="ep-card-title">Micah chapter 5, the tower of the flock, the Lamb of God</div>
+  <div class="ep-card-top"><span>2,924 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-170.html" data-search="ep 170 s02e113 2026-12-14 luke chapter 2, the birth of the lamb of god" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 170 · S02E113</span>
+    <span>2026-12-14 · 00:50:16</span>
+  </div>
+  <div class="ep-card-title">Luke chapter 2, the birth of the Lamb of God</div>
+  <div class="ep-card-top"><span>6,731 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-171.html" data-search="ep 171 s02e114 2026-12-15 micah chapter 4 and 5, the man jesus" data-season="Season 2" data-topics="|Toronto / Weston Rd|Richmond Hill|Medina|">
+  <div class="ep-card-top">
+    <span>EP 171 · S02E114</span>
+    <span>2026-12-15 · 01:10:26</span>
+  </div>
+  <div class="ep-card-title">Micah chapter 4 and 5, the Man Jesus</div>
+  <div class="ep-card-top"><span>9,120 words</span></div>
+  <div class="ep-tags"><span class="tag">Toronto / Weston Rd</span><span class="tag">Richmond Hill</span><span class="tag">Medina</span></div>
+</a><a class="ep-card" href="episodes/ep-172.html" data-search="ep 172 s02e115 2026-12-15 zachariah chapter 12, jehovah is pierced" data-season="Season 2" data-topics="||">
+  <div class="ep-card-top">
+    <span>EP 172 · S02E115</span>
+    <span>2026-12-15 · 00:56:21</span>
+  </div>
+  <div class="ep-card-title">Zachariah chapter 12, Jehovah is pierced</div>
+  <div class="ep-card-top"><span>7,369 words</span></div>
+  <div class="ep-tags"></div>
+</a><a class="ep-card" href="episodes/ep-173.html" data-search="ep 173 s02e116 2026-12-16 zachariah chapter 13, smite the shepherd" data-season="Season 2" data-topics="|Elders / OMEC|Colorado Springs|">
+  <div class="ep-card-top">
+    <span>EP 173 · S02E116</span>
+    <span>2026-12-16 · 00:49:28</span>
+  </div>
+  <div class="ep-card-title">Zachariah chapter 13, smite the Shepherd</div>
+  <div class="ep-card-top"><span>6,749 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Colorado Springs</span></div>
+</a><a class="ep-card" href="episodes/ep-174.html" data-search="ep 174 s02e117 2026-12-17 idolatry in the nazarene church" data-season="Season 2" data-topics="|Elders / OMEC|Beverly Hills|West Akron|Medina|">
+  <div class="ep-card-top">
+    <span>EP 174 · S02E117</span>
+    <span>2026-12-17 · 01:09:14</span>
+  </div>
+  <div class="ep-card-title">Idolatry in the Nazarene Church</div>
+  <div class="ep-card-top"><span>8,663 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Beverly Hills</span><span class="tag">West Akron</span><span class="tag">Medina</span></div>
+</a><a class="ep-card" href="episodes/ep-175.html" data-search="ep 175 s02e118 2026-12-17 zachariah chapter 14, the return of the king" data-season="Season 2" data-topics="|Elders / OMEC|Beverly Hills|">
+  <div class="ep-card-top">
+    <span>EP 175 · S02E118</span>
+    <span>2026-12-17 · 00:45:11</span>
+  </div>
+  <div class="ep-card-title">Zachariah chapter 14, the return of the King</div>
+  <div class="ep-card-top"><span>6,096 words</span></div>
+  <div class="ep-tags"><span class="tag">Elders / OMEC</span><span class="tag">Beverly Hills</span></div>
+</a>
+</div>
+  </main>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" data-pagefind-ignore>
+    <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Close">&times;</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="">
+      <div id="lightboxCap" class="lightbox-cap"></div>
+    </div>
+  </div>
+
+  <footer data-pagefind-ignore>
+    Static client-side archive · Zero trackers · Zero external assets · Verbatim episode transcripts &amp; Notebook visuals
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

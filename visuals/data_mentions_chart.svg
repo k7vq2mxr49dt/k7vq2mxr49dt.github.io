@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 522" role="img" aria-label="Mentions of leadership and congregations across 175 episodes">
+  <rect width="960" height="522" rx="12" fill="#FAF8F5" stroke="#E5DDD4" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="6" rx="3" fill="#9B2C1F"/>
+  <text x="32" y="40" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#1F1C18">Leadership &amp; Congregation Mentions Across 175 Episodes</text>
+  <text x="32" y="64" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#645C54">Exact verbatim occurrence counts from the 1,209,833-word transcript archive (total mentions &amp; episode spread)</text>
+  <text x="211" y="107" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" fill="#2A2520">Elders / OMEC</text>
+  <rect x="225" y="92" width="560" height="22" rx="4" fill="#EDE6DD"/>
+  <rect x="225" y="92" width="560" height="22" rx="4" fill="#9B2C1F"/>
+  <text x="799" y="107" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#1F1C18">181 <tspan fill="#645C54" font-weight="400">(71 eps)</tspan></text>
+  <text x="211" y="147" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" fill="#2A2520">Michael Heiser</text>
+  <rect x="225" y="132" width="560" height="22" rx="4" fill="#EDE6DD"/>
+  <rect x="225" y="132" width="198" height="22" rx="4" fill="#B44635"/>
+  <text x="799" y="147" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#1F1C18">64 <tspan fill="#645C54" font-weight="400">(33 eps)</tspan></text>
+  <text x="211" y="187" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" fill="#2A2520">Beverly Hills</text>
+  <rect x="225" y="172" width="560" height="22" rx="4" fill="#EDE6DD"/>
+  <rect x="225" y="172" width="167" height="22" rx="4" fill="#B44635"/>
+  <text x="799" y="187" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#1F1C18">54 <tspan fill="#645C54" font-weight="400">(11 eps)</tspan></text>
+  <text x="211" y="227" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" fill="#2A2520">Toronto / Weston Rd</text>
+  <rect x="225" y="212" width="560" height="22" rx="4" fill="#EDE6DD"/>
+  <rect x="225" y="212" width="163" height="22" rx="4" fill="#B44635"/>
+  <text x="799" y="227" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#1F1C18">53 <tspan fill="#645C54" font-weight="400">(38 eps)</tspan></text>
+  <text x="211" y="267" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" fill="#2A2520">Medina</text>
+  <rect x="225" y="252" width="560" height="22" rx="4" fill="#EDE6DD"/>
+  <rect x="225" y="252" width="148" height="22" rx="4" fill="#B44635"/>
+  <text x="799" y="267" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#1F1C18">48 <tspan fill="#645C54" font-weight="400">(25 eps)</tspan></text>
+  <text x="211" y="307" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" fill="#2A2520">West Akron</text>
+  <rect x="225" y="292" width="560" height="22" rx="4" fill="#EDE6DD"/>
+  <rect x="225" y="292" width="136" height="22" rx="4" fill="#B44635"/>
+  <text x="799" y="307" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#1F1C18">44 <tspan fill="#645C54" font-weight="400">(27 eps)</tspan></text>
+  <text x="211" y="347" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" fill="#2A2520">Colorado Springs</text>
+  <rect x="225" y="332" width="560" height="22" rx="4" fill="#EDE6DD"/>
+  <rect x="225" y="332" width="129" height="22" rx="4" fill="#7A6A5F"/>
+  <text x="799" y="347" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#1F1C18">42 <tspan fill="#645C54" font-weight="400">(21 eps)</tspan></text>
+  <text x="211" y="387" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" fill="#2A2520">La Puente</text>
+  <rect x="225" y="372" width="560" height="22" rx="4" fill="#EDE6DD"/>
+  <rect x="225" y="372" width="34" height="22" rx="4" fill="#7A6A5F"/>
+  <text x="799" y="387" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#1F1C18">11 <tspan fill="#645C54" font-weight="400">(10 eps)</tspan></text>
+  <text x="211" y="427" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" fill="#2A2520">Richmond Hill</text>
+  <rect x="225" y="412" width="560" height="22" rx="4" fill="#EDE6DD"/>
+  <rect x="225" y="412" width="27" height="22" rx="4" fill="#7A6A5F"/>
+  <text x="799" y="427" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#1F1C18">9 <tspan fill="#645C54" font-weight="400">(4 eps)</tspan></text>
+  <text x="211" y="467" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" fill="#2A2520">Columbia Station</text>
+  <rect x="225" y="452" width="560" height="22" rx="4" fill="#EDE6DD"/>
+  <rect x="225" y="452" width="18" height="22" rx="4" fill="#7A6A5F"/>
+  <text x="799" y="467" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#1F1C18">6 <tspan fill="#645C54" font-weight="400">(2 eps)</tspan></text>
+</svg>
