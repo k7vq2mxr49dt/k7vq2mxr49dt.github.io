@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" role="img" aria-label="Episode length and season timeline across 175 episodes">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" role="img" aria-label="Episode length and season timeline across 182 episodes">
   <rect width="960" height="340" rx="12" fill="#FAF8F5" stroke="#E5DDD4" stroke-width="1.5"/>
   <rect x="0" y="0" width="960" height="6" rx="3" fill="#231E1A"/>
-  <text x="32" y="40" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#1F1C18">Archive Density: Words per Episode (Episodes 001–175)</text>
-  <text x="32" y="64" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#645C54">Chronological spread across Season 1 (stone) and Season 2 (crimson) — 150h 40m total audio</text>
+  <text x="32" y="40" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#1F1C18">Archive Density: Words per Episode (Episodes 001–182)</text>
+  <text x="32" y="64" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#645C54">Chronological spread across Season 1 (stone) and Season 2 (crimson) — 157h 03m total audio</text>
   <line x1="64" y1="237.0" x2="928" y2="237.0" stroke="#E5DDD4" stroke-dasharray="3,3"/>
   <text x="56" y="241.0" text-anchor="end" font-family="-apple-system, sans-serif" font-size="11" fill="#7A7067">3,256</text>
   <line x1="64" y1="186.0" x2="928" y2="186.0" stroke="#E5DDD4" stroke-dasharray="3,3"/>
@@ -11,186 +11,193 @@
   <text x="56" y="139.0" text-anchor="end" font-family="-apple-system, sans-serif" font-size="11" fill="#7A7067">9,768</text>
   <line x1="64" y1="84.0" x2="928" y2="84.0" stroke="#E5DDD4" stroke-dasharray="3,3"/>
   <text x="56" y="88.0" text-anchor="end" font-family="-apple-system, sans-serif" font-size="11" fill="#7A7067">13,024</text>
-  <rect x="64.00" y="261.3" width="3.84" height="26.7" fill="#5E534A" opacity="0.88"><title>Ep 001: Introduction to the Nazarenes (1,707 words)</title></rect>
-  <rect x="68.94" y="232.8" width="3.84" height="55.2" fill="#5E534A" opacity="0.88"><title>Ep 002: What is salvation and where does faith come from? (3,523 words)</title></rect>
-  <rect x="73.87" y="216.1" width="3.84" height="71.9" fill="#5E534A" opacity="0.88"><title>Ep 003: Romans 8:30 the process of Salvation (4,590 words)</title></rect>
-  <rect x="78.81" y="179.1" width="3.84" height="108.9" fill="#5E534A" opacity="0.88"><title>Ep 004: Luke 17 How to increase our faith (6,952 words)</title></rect>
-  <rect x="83.75" y="139.0" width="3.84" height="149.0" fill="#5E534A" opacity="0.88"><title>Ep 005: How does the blood of Jesus save us (9,515 words)</title></rect>
-  <rect x="88.69" y="138.7" width="3.84" height="149.3" fill="#5E534A" opacity="0.88"><title>Ep 006: Luke 21 the last days and Judas (9,531 words)</title></rect>
-  <rect x="93.62" y="218.1" width="3.84" height="69.9" fill="#5E534A" opacity="0.88"><title>Ep 007: Luke 22 Jesus and the sword (4,461 words)</title></rect>
-  <rect x="98.56" y="201.8" width="3.84" height="86.2" fill="#5E534A" opacity="0.88"><title>Ep 008: From unbelief to a son of God, the journey (5,502 words)</title></rect>
-  <rect x="103.50" y="197.3" width="3.84" height="90.7" fill="#5E534A" opacity="0.88"><title>Ep 009: first Corinthians 11 what is communion in Passover (5,790 words)</title></rect>
-  <rect x="108.43" y="202.9" width="3.84" height="85.1" fill="#5E534A" opacity="0.88"><title>Ep 010: The Voice of the Lord and his call (5,430 words)</title></rect>
-  <rect x="113.37" y="140.4" width="3.84" height="147.6" fill="#5E534A" opacity="0.88"><title>Ep 011: What do the spring feast mean to us (9,422 words)</title></rect>
-  <rect x="118.31" y="201.1" width="3.84" height="86.9" fill="#5E534A" opacity="0.88"><title>Ep 012: The four spring feasts of the Lord (5,551 words)</title></rect>
-  <rect x="123.25" y="133.4" width="3.84" height="154.6" fill="#5E534A" opacity="0.88"><title>Ep 013: Hebrews 5 verse seven, did Jesus fear death (9,871 words)</title></rect>
-  <rect x="128.18" y="184.9" width="3.84" height="103.1" fill="#5E534A" opacity="0.88"><title>Ep 014: John 13 part one (6,583 words)</title></rect>
-  <rect x="133.12" y="184.1" width="3.84" height="103.9" fill="#5E534A" opacity="0.88"><title>Ep 015: John 13 part two (6,632 words)</title></rect>
-  <rect x="138.06" y="215.4" width="3.84" height="72.6" fill="#5E534A" opacity="0.88"><title>Ep 016: John 13 Jesus washes the disciples feet (4,633 words)</title></rect>
-  <rect x="142.99" y="188.9" width="3.84" height="99.1" fill="#5E534A" opacity="0.88"><title>Ep 017: The first Exodus and the Old Testament (6,326 words)</title></rect>
-  <rect x="147.93" y="192.4" width="3.84" height="95.6" fill="#5E534A" opacity="0.88"><title>Ep 018: The first Passover and Exodus (6,103 words)</title></rect>
-  <rect x="152.87" y="186.0" width="3.84" height="102.0" fill="#5E534A" opacity="0.88"><title>Ep 019: Psalm 31 and 41 Judas and his betrayal (6,509 words)</title></rect>
-  <rect x="157.81" y="213.9" width="3.84" height="74.1" fill="#5E534A" opacity="0.88"><title>Ep 020: Psalm 69 Judas betrayed Jesus (4,729 words)</title></rect>
-  <rect x="162.74" y="231.2" width="3.84" height="56.8" fill="#5E534A" opacity="0.88"><title>Ep 021: Psalm 109 Judas betrayed Jesus (3,628 words)</title></rect>
-  <rect x="167.68" y="131.1" width="3.84" height="156.9" fill="#5E534A" opacity="0.88"><title>Ep 022: Gethsemane part one (10,018 words)</title></rect>
-  <rect x="172.62" y="150.1" width="3.84" height="137.9" fill="#5E534A" opacity="0.88"><title>Ep 023: Gethsemane part two (8,806 words)</title></rect>
-  <rect x="177.55" y="220.4" width="3.84" height="67.6" fill="#5E534A" opacity="0.88"><title>Ep 024: Gethsemane part three (4,317 words)</title></rect>
-  <rect x="182.49" y="209.7" width="3.84" height="78.3" fill="#5E534A" opacity="0.88"><title>Ep 025: John chapter 17 (5,000 words)</title></rect>
-  <rect x="187.43" y="134.1" width="3.84" height="153.9" fill="#5E534A" opacity="0.88"><title>Ep 026: John 13 the devil sifts the disciples (9,824 words)</title></rect>
-  <rect x="192.37" y="172.2" width="3.84" height="115.8" fill="#5E534A" opacity="0.88"><title>Ep 027: John 14 the Holy Spirit (7,393 words)</title></rect>
-  <rect x="197.30" y="192.8" width="3.84" height="95.2" fill="#5E534A" opacity="0.88"><title>Ep 028: John 15 who are the Nazarene’s (6,079 words)</title></rect>
-  <rect x="202.24" y="218.6" width="3.84" height="69.4" fill="#5E534A" opacity="0.88"><title>Ep 029: The arrest of Jesus part one (4,430 words)</title></rect>
-  <rect x="207.18" y="230.3" width="3.84" height="57.7" fill="#5E534A" opacity="0.88"><title>Ep 030: The arrest of Jesus, part two (3,686 words)</title></rect>
-  <rect x="212.11" y="214.7" width="3.84" height="73.3" fill="#5E534A" opacity="0.88"><title>Ep 031: The arrest of Jesus, part three (4,678 words)</title></rect>
-  <rect x="217.05" y="239.3" width="3.84" height="48.7" fill="#5E534A" opacity="0.88"><title>Ep 032: The arrest of Jesus, part four (3,111 words)</title></rect>
-  <rect x="221.99" y="183.2" width="3.84" height="104.8" fill="#5E534A" opacity="0.88"><title>Ep 033: John 18 the trial of Jesus (6,691 words)</title></rect>
-  <rect x="226.93" y="146.5" width="3.84" height="141.5" fill="#5E534A" opacity="0.88"><title>Ep 034: Jesus before the high priest (9,033 words)</title></rect>
-  <rect x="231.86" y="218.5" width="3.84" height="69.5" fill="#5E534A" opacity="0.88"><title>Ep 035: How does the Lamb of God take away the sins of the world? (4,435 words)</title></rect>
-  <rect x="236.80" y="167.2" width="3.84" height="120.8" fill="#5E534A" opacity="0.88"><title>Ep 036: Proverbs 8 the preexistence of Christ (7,711 words)</title></rect>
-  <rect x="241.74" y="204.4" width="3.84" height="83.6" fill="#5E534A" opacity="0.88"><title>Ep 037: Matthew 27 Barabbas released (5,339 words)</title></rect>
-  <rect x="246.67" y="210.4" width="3.84" height="77.6" fill="#5E534A" opacity="0.88"><title>Ep 038: Psalm 2 the world rages against the Messiah (4,954 words)</title></rect>
-  <rect x="251.61" y="193.3" width="3.84" height="94.7" fill="#5E534A" opacity="0.88"><title>Ep 039: Mark 15 and Luke 23 Pilate and Herod (6,046 words)</title></rect>
-  <rect x="256.55" y="176.8" width="3.84" height="111.2" fill="#5E534A" opacity="0.88"><title>Ep 040: John 18 Jesus and Pilate part one (7,101 words)</title></rect>
-  <rect x="261.49" y="252.4" width="3.84" height="35.6" fill="#5E534A" opacity="0.88"><title>Ep 041: John 19 Jesus and Pilate part two (2,272 words)</title></rect>
-  <rect x="266.42" y="258.7" width="3.84" height="29.3" fill="#5E534A" opacity="0.88"><title>Ep 042: John 19 Jesus and Pilate part three (1,870 words)</title></rect>
-  <rect x="271.36" y="224.7" width="3.84" height="63.3" fill="#5E534A" opacity="0.88"><title>Ep 043: Psalm eight the Son of Man (4,044 words)</title></rect>
-  <rect x="276.30" y="197.6" width="3.84" height="90.4" fill="#5E534A" opacity="0.88"><title>Ep 044: Psalm 16 the Messiah saw no corruption (5,770 words)</title></rect>
-  <rect x="281.23" y="188.7" width="3.84" height="99.3" fill="#5E534A" opacity="0.88"><title>Ep 045: Psalm 91 the Messiah and the devil (6,339 words)</title></rect>
-  <rect x="286.17" y="185.1" width="3.84" height="102.9" fill="#5E534A" opacity="0.88"><title>Ep 046: Psalm 72 and Zachariah 12 the Messiah is pierced (6,572 words)</title></rect>
-  <rect x="291.11" y="237.9" width="3.84" height="50.1" fill="#5E534A" opacity="0.88"><title>Ep 047: Psalm 45 the marriage of the Lamb and the cross (3,196 words)</title></rect>
-  <rect x="296.05" y="205.6" width="3.84" height="82.4" fill="#5E534A" opacity="0.88"><title>Ep 048: Zachariah 3 the BRANCH and the cross (5,258 words)</title></rect>
-  <rect x="300.98" y="188.5" width="3.84" height="99.5" fill="#5E534A" opacity="0.88"><title>Ep 049: Psalm 34 the cross and Ecclesiastes 12 Solomon’s testimony (6,351 words)</title></rect>
-  <rect x="305.92" y="199.6" width="3.84" height="88.4" fill="#5E534A" opacity="0.88"><title>Ep 050: Ecclesiastes 8 Solomon on death and resurrection (5,641 words)</title></rect>
-  <rect x="310.86" y="229.6" width="3.84" height="58.4" fill="#5E534A" opacity="0.88"><title>Ep 051: Psalm 22 Christ and the Cross (3,727 words)</title></rect>
-  <rect x="315.79" y="217.0" width="3.84" height="71.0" fill="#5E534A" opacity="0.88"><title>Ep 052: Psalm 22 Christ and the cross part two (4,534 words)</title></rect>
-  <rect x="320.73" y="182.4" width="3.84" height="105.6" fill="#5E534A" opacity="0.88"><title>Ep 053: Psalm 23 Christ and the grave (6,740 words)</title></rect>
-  <rect x="325.67" y="208.0" width="3.84" height="80.0" fill="#5E534A" opacity="0.88"><title>Ep 054: Psalm 24 Christ and his Ascension (5,110 words)</title></rect>
-  <rect x="330.61" y="216.1" width="3.84" height="71.9" fill="#9B2C1F" opacity="0.88"><title>Ep 055: How are we crucified with Christ (4,592 words)</title></rect>
-  <rect x="335.54" y="158.2" width="3.84" height="129.8" fill="#9B2C1F" opacity="0.88"><title>Ep 056: Jesus on the cross and the second exodus (8,286 words)</title></rect>
-  <rect x="340.48" y="182.8" width="3.84" height="105.2" fill="#9B2C1F" opacity="0.88"><title>Ep 057: If Jesus takes our place on the cross, how are we crucified with Christ? (6,716 words)</title></rect>
-  <rect x="345.42" y="175.4" width="3.84" height="112.6" fill="#9B2C1F" opacity="0.88"><title>Ep 058: Biblical definition of mercy, grace, and adoption (7,191 words)</title></rect>
-  <rect x="350.35" y="126.2" width="3.84" height="161.8" fill="#5E534A" opacity="0.88"><title>Ep 059: Hebrews chapter 2, and a little history of the Columbia Station Church (10,330 words)</title></rect>
-  <rect x="355.29" y="177.5" width="3.84" height="110.5" fill="#9B2C1F" opacity="0.88"><title>Ep 060: What is the gospel of the cross? (7,052 words)</title></rect>
-  <rect x="360.23" y="149.0" width="3.84" height="139.0" fill="#9B2C1F" opacity="0.88"><title>Ep 061: How are we crucified and dead with Christ part two (8,874 words)</title></rect>
-  <rect x="365.17" y="197.1" width="3.84" height="90.9" fill="#9B2C1F" opacity="0.88"><title>Ep 062: How are we crucified and dead with Christ part two (5,801 words)</title></rect>
-  <rect x="370.10" y="155.0" width="3.84" height="133.0" fill="#9B2C1F" opacity="0.88"><title>Ep 063: Jesus Christ is Grace (8,492 words)</title></rect>
-  <rect x="375.04" y="161.3" width="3.84" height="126.7" fill="#9B2C1F" opacity="0.88"><title>Ep 064: Jesus Christ is Grace part two (8,092 words)</title></rect>
-  <rect x="379.98" y="143.9" width="3.84" height="144.1" fill="#9B2C1F" opacity="0.88"><title>Ep 065: Jesus Christ is Grace part three (9,197 words)</title></rect>
-  <rect x="384.91" y="169.0" width="3.84" height="119.0" fill="#9B2C1F" opacity="0.88"><title>Ep 066: Jesus Christ is Grace part four (7,598 words)</title></rect>
-  <rect x="389.85" y="119.5" width="3.84" height="168.5" fill="#9B2C1F" opacity="0.88"><title>Ep 067: Jesus Christ is Grace part five (10,759 words)</title></rect>
-  <rect x="394.79" y="201.9" width="3.84" height="86.1" fill="#9B2C1F" opacity="0.88"><title>Ep 068: Does God harden our hearts? (5,496 words)</title></rect>
-  <rect x="399.73" y="203.8" width="3.84" height="84.2" fill="#9B2C1F" opacity="0.88"><title>Ep 069: Does God harden our heart part two (5,374 words)</title></rect>
-  <rect x="404.66" y="176.3" width="3.84" height="111.7" fill="#9B2C1F" opacity="0.88"><title>Ep 070: Who blinds our minds to the gospel of the cross (7,131 words)</title></rect>
-  <rect x="409.60" y="177.5" width="3.84" height="110.5" fill="#9B2C1F" opacity="0.88"><title>Ep 071: What is unbelief? (7,054 words)</title></rect>
-  <rect x="414.54" y="174.3" width="3.84" height="113.7" fill="#9B2C1F" opacity="0.88"><title>Ep 072: Jesus, the Messiah and the Holy Spirit in the Old Testament (7,261 words)</title></rect>
-  <rect x="419.47" y="219.0" width="3.84" height="69.0" fill="#9B2C1F" opacity="0.88"><title>Ep 073: Jesus and the Holy Ghost in the gospels (4,405 words)</title></rect>
-  <rect x="424.41" y="182.0" width="3.84" height="106.0" fill="#9B2C1F" opacity="0.88"><title>Ep 074: The risen Jesus and the Holy Ghost (6,767 words)</title></rect>
-  <rect x="429.35" y="164.3" width="3.84" height="123.7" fill="#9B2C1F" opacity="0.88"><title>Ep 075: Jesus is the treasure (7,896 words)</title></rect>
-  <rect x="434.29" y="137.7" width="3.84" height="150.3" fill="#9B2C1F" opacity="0.88"><title>Ep 076: The mystery of the Cross why was it hidden in the Hebrew scriptures? (9,598 words)</title></rect>
-  <rect x="439.22" y="218.9" width="3.84" height="69.1" fill="#9B2C1F" opacity="0.88"><title>Ep 077: Paul and the Gospel of the Cross (4,410 words)</title></rect>
-  <rect x="444.16" y="169.9" width="3.84" height="118.1" fill="#9B2C1F" opacity="0.88"><title>Ep 078: Paul crucified with Christ (7,537 words)</title></rect>
-  <rect x="449.10" y="192.2" width="3.84" height="95.8" fill="#9B2C1F" opacity="0.88"><title>Ep 079: They couldn’t kill Jesus if they tried, and they did try (6,118 words)</title></rect>
-  <rect x="454.03" y="157.1" width="3.84" height="130.9" fill="#9B2C1F" opacity="0.88"><title>Ep 080: He who knew no sin (8,354 words)</title></rect>
-  <rect x="458.97" y="153.1" width="3.84" height="134.9" fill="#9B2C1F" opacity="0.88"><title>Ep 081: What is the difference between eternal and immortal? (8,610 words)</title></rect>
-  <rect x="463.91" y="126.8" width="3.84" height="161.2" fill="#9B2C1F" opacity="0.88"><title>Ep 082: The Way the Truth and the Life (10,292 words)</title></rect>
-  <rect x="468.85" y="178.8" width="3.84" height="109.2" fill="#9B2C1F" opacity="0.88"><title>Ep 083: The Way the Truth and the Life part two (6,971 words)</title></rect>
-  <rect x="473.78" y="160.9" width="3.84" height="127.1" fill="#9B2C1F" opacity="0.88"><title>Ep 084: What is death (8,115 words)</title></rect>
-  <rect x="478.72" y="129.5" width="3.84" height="158.5" fill="#9B2C1F" opacity="0.88"><title>Ep 085: What is death part two (10,116 words)</title></rect>
-  <rect x="483.66" y="143.6" width="3.84" height="144.4" fill="#9B2C1F" opacity="0.88"><title>Ep 086: The Seed of the woman and the Gift of God (9,221 words)</title></rect>
-  <rect x="488.59" y="135.8" width="3.84" height="152.2" fill="#9B2C1F" opacity="0.88"><title>Ep 087: What is justification? (9,714 words)</title></rect>
-  <rect x="493.53" y="132.3" width="3.84" height="155.7" fill="#9B2C1F" opacity="0.88"><title>Ep 088: The blood of Christ (9,940 words)</title></rect>
-  <rect x="498.47" y="206.1" width="3.84" height="81.9" fill="#9B2C1F" opacity="0.88"><title>Ep 089: What is the Cross? (5,227 words)</title></rect>
-  <rect x="503.41" y="161.7" width="3.84" height="126.3" fill="#9B2C1F" opacity="0.88"><title>Ep 090: What does it mean to be in and with Christ? (8,063 words)</title></rect>
-  <rect x="508.34" y="183.4" width="3.84" height="104.6" fill="#9B2C1F" opacity="0.88"><title>Ep 091: What is corruption? (6,675 words)</title></rect>
-  <rect x="513.28" y="146.1" width="3.84" height="141.9" fill="#9B2C1F" opacity="0.88"><title>Ep 092: What is the similitude and form of God? (9,060 words)</title></rect>
-  <rect x="518.22" y="205.0" width="3.84" height="83.0" fill="#9B2C1F" opacity="0.88"><title>Ep 093: What does the word cup refer to in scripture? (5,301 words)</title></rect>
-  <rect x="523.15" y="193.3" width="3.84" height="94.7" fill="#9B2C1F" opacity="0.88"><title>Ep 094: The cup part two (6,047 words)</title></rect>
-  <rect x="528.09" y="164.3" width="3.84" height="123.7" fill="#5E534A" opacity="0.88"><title>Ep 095: God’s wrath (7,898 words)</title></rect>
-  <rect x="533.03" y="121.8" width="3.84" height="166.2" fill="#9B2C1F" opacity="0.88"><title>Ep 096: The wrath of God is separation from Christ (10,613 words)</title></rect>
-  <rect x="537.97" y="183.1" width="3.84" height="104.9" fill="#9B2C1F" opacity="0.88"><title>Ep 097: The introduction to the crucifixion part one (6,700 words)</title></rect>
-  <rect x="542.90" y="179.9" width="3.84" height="108.1" fill="#9B2C1F" opacity="0.88"><title>Ep 098: The introduction to the crucifixion part two (6,903 words)</title></rect>
-  <rect x="547.84" y="174.9" width="3.84" height="113.1" fill="#9B2C1F" opacity="0.88"><title>Ep 099: The victory song of Jesus, you have to hear this!!! Psalm 115 (7,223 words)</title></rect>
-  <rect x="552.78" y="186.5" width="3.84" height="101.5" fill="#9B2C1F" opacity="0.88"><title>Ep 100: The victory song of Jesus Psalm 116, part two (6,483 words)</title></rect>
-  <rect x="557.71" y="176.7" width="3.84" height="111.3" fill="#9B2C1F" opacity="0.88"><title>Ep 101: The victory song of Jesus, part three, Psalm 117 (7,107 words)</title></rect>
-  <rect x="562.65" y="161.1" width="3.84" height="126.9" fill="#9B2C1F" opacity="0.88"><title>Ep 102: The victory song of Jesus Psalm 118, part four (8,103 words)</title></rect>
-  <rect x="567.59" y="208.2" width="3.84" height="79.8" fill="#9B2C1F" opacity="0.88"><title>Ep 103: The curse and blessing in the garden of Eden (5,095 words)</title></rect>
-  <rect x="572.53" y="196.3" width="3.84" height="91.7" fill="#9B2C1F" opacity="0.88"><title>Ep 104: Genesis chapter 5, the birth of Noah (5,853 words)</title></rect>
-  <rect x="577.46" y="202.0" width="3.84" height="86.0" fill="#9B2C1F" opacity="0.88"><title>Ep 105: The seed of the Woman and the seed of Satan (5,491 words)</title></rect>
-  <rect x="582.40" y="243.8" width="3.84" height="44.2" fill="#9B2C1F" opacity="0.88"><title>Ep 106: The seed of the Woman and the seed of Satan part two (2,824 words)</title></rect>
-  <rect x="587.34" y="184.7" width="3.84" height="103.3" fill="#9B2C1F" opacity="0.88"><title>Ep 107: The keys of the house of David and of death and Hell (6,597 words)</title></rect>
-  <rect x="592.27" y="133.6" width="3.84" height="154.4" fill="#9B2C1F" opacity="0.88"><title>Ep 108: The devil and his angels, and false teaching in the church, Jude chapter 1 (9,856 words)</title></rect>
-  <rect x="597.21" y="182.4" width="3.84" height="105.6" fill="#9B2C1F" opacity="0.88"><title>Ep 109: Jesus and the demons (6,739 words)</title></rect>
-  <rect x="602.15" y="180.8" width="3.84" height="107.2" fill="#5E534A" opacity="0.88"><title>Ep 110: Jesus, our champion in the wilderness with the devil (6,841 words)</title></rect>
-  <rect x="607.09" y="191.8" width="3.84" height="96.2" fill="#9B2C1F" opacity="0.88"><title>Ep 111: Jesus, our champion part two (6,140 words)</title></rect>
-  <rect x="612.02" y="147.2" width="3.84" height="140.8" fill="#9B2C1F" opacity="0.88"><title>Ep 112: The great red Dragon, who is he in the Old Testament? (8,988 words)</title></rect>
-  <rect x="616.96" y="243.8" width="3.84" height="44.2" fill="#9B2C1F" opacity="0.88"><title>Ep 113: Drako the dragon (2,822 words)</title></rect>
-  <rect x="621.90" y="241.8" width="3.84" height="46.2" fill="#9B2C1F" opacity="0.88"><title>Ep 114: Drako the dragon part two (2,947 words)</title></rect>
-  <rect x="626.83" y="116.8" width="3.84" height="171.2" fill="#9B2C1F" opacity="0.88"><title>Ep 115: The old serpent from the beginning (10,931 words)</title></rect>
-  <rect x="631.77" y="149.1" width="3.84" height="138.9" fill="#9B2C1F" opacity="0.88"><title>Ep 116: Leviathan, the king of pride Job chapter 41 (8,867 words)</title></rect>
-  <rect x="636.71" y="178.7" width="3.84" height="109.3" fill="#9B2C1F" opacity="0.88"><title>Ep 117: The war of the lamb and the dragon (6,976 words)</title></rect>
-  <rect x="641.65" y="154.2" width="3.84" height="133.8" fill="#9B2C1F" opacity="0.88"><title>Ep 118: Chronology of the book of Ezekiel and the king  of Tyre (8,545 words)</title></rect>
-  <rect x="646.58" y="182.7" width="3.84" height="105.3" fill="#9B2C1F" opacity="0.88"><title>Ep 119: Ezekiel chapter 26, the devil says aha (6,725 words)</title></rect>
-  <rect x="651.52" y="194.2" width="3.84" height="93.8" fill="#9B2C1F" opacity="0.88"><title>Ep 120: The devil in his wisdom, meet Christ, who is wisdom on the cross, Ezekiel chapter 27 (5,987 words)</title></rect>
-  <rect x="656.46" y="167.9" width="3.84" height="120.1" fill="#9B2C1F" opacity="0.88"><title>Ep 121: The covering cherub versus the everlasting arms, Ezekiel chapter 28 (7,668 words)</title></rect>
-  <rect x="661.39" y="130.3" width="3.84" height="157.7" fill="#9B2C1F" opacity="0.88"><title>Ep 122: Who is Jesus and why did Jesus have to die? (10,071 words)</title></rect>
-  <rect x="666.33" y="154.1" width="3.84" height="133.9" fill="#9B2C1F" opacity="0.88"><title>Ep 123: The dragon and the Messiah, Ezekiel chapter 29 (8,549 words)</title></rect>
-  <rect x="671.27" y="118.1" width="3.84" height="169.9" fill="#9B2C1F" opacity="0.88"><title>Ep 124: What is Man that thou art mindful of him? (10,849 words)</title></rect>
-  <rect x="676.21" y="208.5" width="3.84" height="79.5" fill="#9B2C1F" opacity="0.88"><title>Ep 125: Crucified with Christ (5,073 words)</title></rect>
-  <rect x="681.14" y="130.4" width="3.84" height="157.6" fill="#9B2C1F" opacity="0.88"><title>Ep 126: What is the true gospel of Christ? (10,061 words)</title></rect>
-  <rect x="686.08" y="107.2" width="3.84" height="180.8" fill="#9B2C1F" opacity="0.88"><title>Ep 127: How to know, and do, and teach the Gospel of Christ (11,545 words)</title></rect>
-  <rect x="691.02" y="84.0" width="3.84" height="204.0" fill="#9B2C1F" opacity="0.88"><title>Ep 128: Living the Gospel of Christ, part two (13,024 words)</title></rect>
-  <rect x="695.95" y="171.9" width="3.84" height="116.1" fill="#9B2C1F" opacity="0.88"><title>Ep 129: Ezekiel chapter 30 and the mark of the beast 666 (7,412 words)</title></rect>
-  <rect x="700.89" y="152.1" width="3.84" height="135.9" fill="#9B2C1F" opacity="0.88"><title>Ep 130: What is worship and how are we supposed to worship? (8,674 words)</title></rect>
-  <rect x="705.83" y="218.8" width="3.84" height="69.2" fill="#9B2C1F" opacity="0.88"><title>Ep 131: Wake up, pay attention to what’s happening (4,417 words)</title></rect>
-  <rect x="710.77" y="124.6" width="3.84" height="163.4" fill="#9B2C1F" opacity="0.88"><title>Ep 132: Christ crucified Matthew chapter 27 (10,432 words)</title></rect>
-  <rect x="715.70" y="171.8" width="3.84" height="116.2" fill="#9B2C1F" opacity="0.88"><title>Ep 133: Christ crucified, Mark chapter 15 (7,416 words)</title></rect>
-  <rect x="720.64" y="194.8" width="3.84" height="93.2" fill="#9B2C1F" opacity="0.88"><title>Ep 134: The New Testament predates the Old Testament, Luke chapter 23 (5,947 words)</title></rect>
-  <rect x="725.58" y="148.3" width="3.84" height="139.7" fill="#9B2C1F" opacity="0.88"><title>Ep 135: Christ crucified John chapter 19 (8,922 words)</title></rect>
-  <rect x="730.51" y="185.6" width="3.84" height="102.4" fill="#9B2C1F" opacity="0.88"><title>Ep 136: Jesus is a gardener in a garden (6,540 words)</title></rect>
-  <rect x="735.45" y="170.6" width="3.84" height="117.4" fill="#9B2C1F" opacity="0.88"><title>Ep 137: The miracle of the Hebrew Bible, Old Testament (7,494 words)</title></rect>
-  <rect x="740.39" y="218.3" width="3.84" height="69.7" fill="#9B2C1F" opacity="0.88"><title>Ep 138: The book of the prophet Hosea, a book like no other (4,447 words)</title></rect>
-  <rect x="745.33" y="162.2" width="3.84" height="125.8" fill="#9B2C1F" opacity="0.88"><title>Ep 139: Hosea chapter 1, the Gospel in the Old Testament (8,033 words)</title></rect>
-  <rect x="750.26" y="205.1" width="3.84" height="82.9" fill="#9B2C1F" opacity="0.88"><title>Ep 140: Hosea chapter 2 and 3 the Lord God as the bridegroom (5,293 words)</title></rect>
-  <rect x="755.20" y="140.3" width="3.84" height="147.7" fill="#9B2C1F" opacity="0.88"><title>Ep 141: Hosea chapter 4, 5, and 6, Ephraim the prodigal son (9,429 words)</title></rect>
-  <rect x="760.14" y="188.0" width="3.84" height="100.0" fill="#9B2C1F" opacity="0.88"><title>Ep 142: Hosea chapters 7-10 Bethel vs Beth-Aven (6,382 words)</title></rect>
-  <rect x="765.07" y="156.0" width="3.84" height="132.0" fill="#9B2C1F" opacity="0.88"><title>Ep 143: Hosea chapter 11 and 12 the Trinity in Hosea (8,429 words)</title></rect>
-  <rect x="770.01" y="199.9" width="3.84" height="88.1" fill="#9B2C1F" opacity="0.88"><title>Ep 144: Hosea chapter 13 Jesus destroys death by dying (5,625 words)</title></rect>
-  <rect x="774.95" y="230.7" width="3.84" height="57.3" fill="#9B2C1F" opacity="0.88"><title>Ep 145: Hosea chapter 14 the prodigal son returns to the Father’s house (3,658 words)</title></rect>
-  <rect x="779.89" y="154.8" width="3.84" height="133.2" fill="#9B2C1F" opacity="0.88"><title>Ep 146: The Bible current events and World War III (8,503 words)</title></rect>
-  <rect x="784.82" y="142.2" width="3.84" height="145.8" fill="#9B2C1F" opacity="0.88"><title>Ep 147: The prophet Hosea in the New Testament (9,310 words)</title></rect>
-  <rect x="789.76" y="158.8" width="3.84" height="129.2" fill="#9B2C1F" opacity="0.88"><title>Ep 148: Romans, chapter 9, who is Israel? (8,246 words)</title></rect>
-  <rect x="794.70" y="171.7" width="3.84" height="116.3" fill="#9B2C1F" opacity="0.88"><title>Ep 149: Romans chapter 10, how Israel is saved (7,424 words)</title></rect>
-  <rect x="799.63" y="167.0" width="3.84" height="121.0" fill="#9B2C1F" opacity="0.88"><title>Ep 150: Romans, chapter 11, the tree of life (7,723 words)</title></rect>
-  <rect x="804.57" y="168.9" width="3.84" height="119.1" fill="#9B2C1F" opacity="0.88"><title>Ep 151: All Israel saved (7,604 words)</title></rect>
-  <rect x="809.51" y="166.1" width="3.84" height="121.9" fill="#9B2C1F" opacity="0.88"><title>Ep 152: AI and the image of the beast Revelation chapter 13 (7,784 words)</title></rect>
-  <rect x="814.45" y="196.2" width="3.84" height="91.8" fill="#9B2C1F" opacity="0.88"><title>Ep 153: The two false Messiah’s, Christianity, Judaism, and Islam (5,862 words)</title></rect>
-  <rect x="819.38" y="164.0" width="3.84" height="124.0" fill="#9B2C1F" opacity="0.88"><title>Ep 154: What is the head covering? (7,914 words)</title></rect>
-  <rect x="824.32" y="204.9" width="3.84" height="83.1" fill="#9B2C1F" opacity="0.88"><title>Ep 155: What is Truth, the Truth is not common sense (5,306 words)</title></rect>
-  <rect x="829.26" y="181.8" width="3.84" height="106.2" fill="#9B2C1F" opacity="0.88"><title>Ep 156: Zachariah chapter 1, the angel of the Lord and the Carpenter (6,781 words)</title></rect>
-  <rect x="834.19" y="168.4" width="3.84" height="119.6" fill="#9B2C1F" opacity="0.88"><title>Ep 157: Zachariah chapter 2, Jehovah sends Jehovah (7,635 words)</title></rect>
-  <rect x="839.13" y="139.9" width="3.84" height="148.1" fill="#9B2C1F" opacity="0.88"><title>Ep 158: Zachariah chapter 3, the Branch the Christ (9,454 words)</title></rect>
-  <rect x="844.07" y="199.3" width="3.84" height="88.7" fill="#9B2C1F" opacity="0.88"><title>Ep 159: Zachariah chapter 4, the two anointed ones, the two witnesses (5,666 words)</title></rect>
-  <rect x="849.01" y="158.1" width="3.84" height="129.9" fill="#9B2C1F" opacity="0.88"><title>Ep 160: Zachariah chapter 5, the Devil’s house in Shinar (8,294 words)</title></rect>
-  <rect x="853.94" y="179.4" width="3.84" height="108.6" fill="#9B2C1F" opacity="0.88"><title>Ep 161: Zachariah chapter 6, Behold the Man (6,934 words)</title></rect>
-  <rect x="858.88" y="153.6" width="3.84" height="134.4" fill="#9B2C1F" opacity="0.88"><title>Ep 162: Zachariah chapter 7 and 8, what and who is Zion? (8,580 words)</title></rect>
-  <rect x="863.82" y="203.1" width="3.84" height="84.9" fill="#9B2C1F" opacity="0.88"><title>Ep 163: Zachariah chapter 9, behold the King (5,423 words)</title></rect>
-  <rect x="868.75" y="176.6" width="3.84" height="111.4" fill="#9B2C1F" opacity="0.88"><title>Ep 164: Zachariah chapter 10, the Good Shepherd and the second Exodus (7,114 words)</title></rect>
-  <rect x="873.69" y="191.2" width="3.84" height="96.8" fill="#9B2C1F" opacity="0.88"><title>Ep 165: Zachariah chapter 11, the Idol Shepherd, the Beast (6,178 words)</title></rect>
-  <rect x="878.63" y="165.3" width="3.84" height="122.7" fill="#9B2C1F" opacity="0.88"><title>Ep 166: The prophets, Daniel and Zachariah, who is the antichrist and where does he come from? (7,833 words)</title></rect>
-  <rect x="883.57" y="141.2" width="3.84" height="146.8" fill="#9B2C1F" opacity="0.88"><title>Ep 167: First Corinthians chapter 13, who and what is Charity (9,375 words)</title></rect>
-  <rect x="888.50" y="197.2" width="3.84" height="90.8" fill="#9B2C1F" opacity="0.88"><title>Ep 168: Micah chapter 4, the tower of the flock, the Lamb of God (5,797 words)</title></rect>
-  <rect x="893.44" y="242.2" width="3.84" height="45.8" fill="#9B2C1F" opacity="0.88"><title>Ep 169: Micah chapter 5, the tower of the flock, the Lamb of God (2,924 words)</title></rect>
-  <rect x="898.38" y="182.6" width="3.84" height="105.4" fill="#9B2C1F" opacity="0.88"><title>Ep 170: Luke chapter 2, the birth of the Lamb of God (6,731 words)</title></rect>
-  <rect x="903.31" y="145.1" width="3.84" height="142.9" fill="#9B2C1F" opacity="0.88"><title>Ep 171: Micah chapter 4 and 5, the Man Jesus (9,120 words)</title></rect>
-  <rect x="908.25" y="172.6" width="3.84" height="115.4" fill="#9B2C1F" opacity="0.88"><title>Ep 172: Zachariah chapter 12, Jehovah is pierced (7,369 words)</title></rect>
-  <rect x="913.19" y="182.3" width="3.84" height="105.7" fill="#9B2C1F" opacity="0.88"><title>Ep 173: Zachariah chapter 13, smite the Shepherd (6,749 words)</title></rect>
-  <rect x="918.13" y="152.3" width="3.84" height="135.7" fill="#9B2C1F" opacity="0.88"><title>Ep 174: Idolatry in the Nazarene Church (8,663 words)</title></rect>
-  <rect x="923.06" y="192.5" width="3.84" height="95.5" fill="#9B2C1F" opacity="0.88"><title>Ep 175: Zachariah chapter 14, the return of the King (6,096 words)</title></rect>
+  <rect x="64.00" y="261.3" width="3.70" height="26.7" fill="#5E534A" opacity="0.88"><title>Ep 001: Introduction to the Nazarenes (1,707 words)</title></rect>
+  <rect x="68.75" y="232.8" width="3.70" height="55.2" fill="#5E534A" opacity="0.88"><title>Ep 002: What is salvation and where does faith come from? (3,523 words)</title></rect>
+  <rect x="73.49" y="216.1" width="3.70" height="71.9" fill="#5E534A" opacity="0.88"><title>Ep 003: Romans 8:30 the process of Salvation (4,590 words)</title></rect>
+  <rect x="78.24" y="179.1" width="3.70" height="108.9" fill="#5E534A" opacity="0.88"><title>Ep 004: Luke 17 How to increase our faith (6,952 words)</title></rect>
+  <rect x="82.99" y="139.0" width="3.70" height="149.0" fill="#5E534A" opacity="0.88"><title>Ep 005: How does the blood of Jesus save us (9,515 words)</title></rect>
+  <rect x="87.74" y="138.7" width="3.70" height="149.3" fill="#5E534A" opacity="0.88"><title>Ep 006: Luke 21 the last days and Judas (9,531 words)</title></rect>
+  <rect x="92.48" y="218.1" width="3.70" height="69.9" fill="#5E534A" opacity="0.88"><title>Ep 007: Luke 22 Jesus and the sword (4,461 words)</title></rect>
+  <rect x="97.23" y="201.8" width="3.70" height="86.2" fill="#5E534A" opacity="0.88"><title>Ep 008: From unbelief to a son of God, the journey (5,502 words)</title></rect>
+  <rect x="101.98" y="197.3" width="3.70" height="90.7" fill="#5E534A" opacity="0.88"><title>Ep 009: first Corinthians 11 what is communion in Passover (5,790 words)</title></rect>
+  <rect x="106.73" y="202.9" width="3.70" height="85.1" fill="#5E534A" opacity="0.88"><title>Ep 010: The Voice of the Lord and his call (5,430 words)</title></rect>
+  <rect x="111.47" y="140.4" width="3.70" height="147.6" fill="#5E534A" opacity="0.88"><title>Ep 011: What do the spring feast mean to us (9,422 words)</title></rect>
+  <rect x="116.22" y="201.1" width="3.70" height="86.9" fill="#5E534A" opacity="0.88"><title>Ep 012: The four spring feasts of the Lord (5,551 words)</title></rect>
+  <rect x="120.97" y="133.4" width="3.70" height="154.6" fill="#5E534A" opacity="0.88"><title>Ep 013: Hebrews 5 verse seven, did Jesus fear death (9,871 words)</title></rect>
+  <rect x="125.71" y="184.9" width="3.70" height="103.1" fill="#5E534A" opacity="0.88"><title>Ep 014: John 13 part one (6,583 words)</title></rect>
+  <rect x="130.46" y="184.1" width="3.70" height="103.9" fill="#5E534A" opacity="0.88"><title>Ep 015: John 13 part two (6,632 words)</title></rect>
+  <rect x="135.21" y="215.4" width="3.70" height="72.6" fill="#5E534A" opacity="0.88"><title>Ep 016: John 13 Jesus washes the disciples feet (4,633 words)</title></rect>
+  <rect x="139.96" y="188.9" width="3.70" height="99.1" fill="#5E534A" opacity="0.88"><title>Ep 017: The first Exodus and the Old Testament (6,326 words)</title></rect>
+  <rect x="144.70" y="192.4" width="3.70" height="95.6" fill="#5E534A" opacity="0.88"><title>Ep 018: The first Passover and Exodus (6,103 words)</title></rect>
+  <rect x="149.45" y="186.0" width="3.70" height="102.0" fill="#5E534A" opacity="0.88"><title>Ep 019: Psalm 31 and 41 Judas and his betrayal (6,509 words)</title></rect>
+  <rect x="154.20" y="213.9" width="3.70" height="74.1" fill="#5E534A" opacity="0.88"><title>Ep 020: Psalm 69 Judas betrayed Jesus (4,729 words)</title></rect>
+  <rect x="158.95" y="231.2" width="3.70" height="56.8" fill="#5E534A" opacity="0.88"><title>Ep 021: Psalm 109 Judas betrayed Jesus (3,628 words)</title></rect>
+  <rect x="163.69" y="131.1" width="3.70" height="156.9" fill="#5E534A" opacity="0.88"><title>Ep 022: Gethsemane part one (10,018 words)</title></rect>
+  <rect x="168.44" y="150.1" width="3.70" height="137.9" fill="#5E534A" opacity="0.88"><title>Ep 023: Gethsemane part two (8,806 words)</title></rect>
+  <rect x="173.19" y="220.4" width="3.70" height="67.6" fill="#5E534A" opacity="0.88"><title>Ep 024: Gethsemane part three (4,317 words)</title></rect>
+  <rect x="177.93" y="209.7" width="3.70" height="78.3" fill="#5E534A" opacity="0.88"><title>Ep 025: John chapter 17 (5,000 words)</title></rect>
+  <rect x="182.68" y="134.1" width="3.70" height="153.9" fill="#5E534A" opacity="0.88"><title>Ep 026: John 13 the devil sifts the disciples (9,824 words)</title></rect>
+  <rect x="187.43" y="172.2" width="3.70" height="115.8" fill="#5E534A" opacity="0.88"><title>Ep 027: John 14 the Holy Spirit (7,393 words)</title></rect>
+  <rect x="192.18" y="192.8" width="3.70" height="95.2" fill="#5E534A" opacity="0.88"><title>Ep 028: John 15 who are the Nazarene’s (6,079 words)</title></rect>
+  <rect x="196.92" y="218.6" width="3.70" height="69.4" fill="#5E534A" opacity="0.88"><title>Ep 029: The arrest of Jesus part one (4,430 words)</title></rect>
+  <rect x="201.67" y="230.3" width="3.70" height="57.7" fill="#5E534A" opacity="0.88"><title>Ep 030: The arrest of Jesus, part two (3,686 words)</title></rect>
+  <rect x="206.42" y="214.7" width="3.70" height="73.3" fill="#5E534A" opacity="0.88"><title>Ep 031: The arrest of Jesus, part three (4,678 words)</title></rect>
+  <rect x="211.16" y="239.3" width="3.70" height="48.7" fill="#5E534A" opacity="0.88"><title>Ep 032: The arrest of Jesus, part four (3,111 words)</title></rect>
+  <rect x="215.91" y="183.2" width="3.70" height="104.8" fill="#5E534A" opacity="0.88"><title>Ep 033: John 18 the trial of Jesus (6,691 words)</title></rect>
+  <rect x="220.66" y="146.5" width="3.70" height="141.5" fill="#5E534A" opacity="0.88"><title>Ep 034: Jesus before the high priest (9,033 words)</title></rect>
+  <rect x="225.41" y="218.5" width="3.70" height="69.5" fill="#5E534A" opacity="0.88"><title>Ep 035: How does the Lamb of God take away the sins of the world? (4,435 words)</title></rect>
+  <rect x="230.15" y="167.2" width="3.70" height="120.8" fill="#5E534A" opacity="0.88"><title>Ep 036: Proverbs 8 the preexistence of Christ (7,711 words)</title></rect>
+  <rect x="234.90" y="204.4" width="3.70" height="83.6" fill="#5E534A" opacity="0.88"><title>Ep 037: Matthew 27 Barabbas released (5,339 words)</title></rect>
+  <rect x="239.65" y="210.4" width="3.70" height="77.6" fill="#5E534A" opacity="0.88"><title>Ep 038: Psalm 2 the world rages against the Messiah (4,954 words)</title></rect>
+  <rect x="244.40" y="193.3" width="3.70" height="94.7" fill="#5E534A" opacity="0.88"><title>Ep 039: Mark 15 and Luke 23 Pilate and Herod (6,046 words)</title></rect>
+  <rect x="249.14" y="176.8" width="3.70" height="111.2" fill="#5E534A" opacity="0.88"><title>Ep 040: John 18 Jesus and Pilate part one (7,101 words)</title></rect>
+  <rect x="253.89" y="252.4" width="3.70" height="35.6" fill="#5E534A" opacity="0.88"><title>Ep 041: John 19 Jesus and Pilate part two (2,272 words)</title></rect>
+  <rect x="258.64" y="258.7" width="3.70" height="29.3" fill="#5E534A" opacity="0.88"><title>Ep 042: John 19 Jesus and Pilate part three (1,870 words)</title></rect>
+  <rect x="263.38" y="224.7" width="3.70" height="63.3" fill="#5E534A" opacity="0.88"><title>Ep 043: Psalm eight the Son of Man (4,044 words)</title></rect>
+  <rect x="268.13" y="197.6" width="3.70" height="90.4" fill="#5E534A" opacity="0.88"><title>Ep 044: Psalm 16 the Messiah saw no corruption (5,770 words)</title></rect>
+  <rect x="272.88" y="188.7" width="3.70" height="99.3" fill="#5E534A" opacity="0.88"><title>Ep 045: Psalm 91 the Messiah and the devil (6,339 words)</title></rect>
+  <rect x="277.63" y="185.1" width="3.70" height="102.9" fill="#5E534A" opacity="0.88"><title>Ep 046: Psalm 72 and Zachariah 12 the Messiah is pierced (6,572 words)</title></rect>
+  <rect x="282.37" y="237.9" width="3.70" height="50.1" fill="#5E534A" opacity="0.88"><title>Ep 047: Psalm 45 the marriage of the Lamb and the cross (3,196 words)</title></rect>
+  <rect x="287.12" y="205.6" width="3.70" height="82.4" fill="#5E534A" opacity="0.88"><title>Ep 048: Zachariah 3 the BRANCH and the cross (5,258 words)</title></rect>
+  <rect x="291.87" y="188.5" width="3.70" height="99.5" fill="#5E534A" opacity="0.88"><title>Ep 049: Psalm 34 the cross and Ecclesiastes 12 Solomon’s testimony (6,351 words)</title></rect>
+  <rect x="296.62" y="199.6" width="3.70" height="88.4" fill="#5E534A" opacity="0.88"><title>Ep 050: Ecclesiastes 8 Solomon on death and resurrection (5,641 words)</title></rect>
+  <rect x="301.36" y="229.6" width="3.70" height="58.4" fill="#5E534A" opacity="0.88"><title>Ep 051: Psalm 22 Christ and the Cross (3,727 words)</title></rect>
+  <rect x="306.11" y="217.0" width="3.70" height="71.0" fill="#5E534A" opacity="0.88"><title>Ep 052: Psalm 22 Christ and the cross part two (4,534 words)</title></rect>
+  <rect x="310.86" y="182.4" width="3.70" height="105.6" fill="#5E534A" opacity="0.88"><title>Ep 053: Psalm 23 Christ and the grave (6,740 words)</title></rect>
+  <rect x="315.60" y="208.0" width="3.70" height="80.0" fill="#5E534A" opacity="0.88"><title>Ep 054: Psalm 24 Christ and his Ascension (5,110 words)</title></rect>
+  <rect x="320.35" y="216.1" width="3.70" height="71.9" fill="#9B2C1F" opacity="0.88"><title>Ep 055: How are we crucified with Christ (4,592 words)</title></rect>
+  <rect x="325.10" y="158.2" width="3.70" height="129.8" fill="#9B2C1F" opacity="0.88"><title>Ep 056: Jesus on the cross and the second exodus (8,286 words)</title></rect>
+  <rect x="329.85" y="182.8" width="3.70" height="105.2" fill="#9B2C1F" opacity="0.88"><title>Ep 057: If Jesus takes our place on the cross, how are we crucified with Christ? (6,716 words)</title></rect>
+  <rect x="334.59" y="175.4" width="3.70" height="112.6" fill="#9B2C1F" opacity="0.88"><title>Ep 058: Biblical definition of mercy, grace, and adoption (7,191 words)</title></rect>
+  <rect x="339.34" y="126.2" width="3.70" height="161.8" fill="#5E534A" opacity="0.88"><title>Ep 059: Hebrews chapter 2, and a little history of the Columbia Station Church (10,330 words)</title></rect>
+  <rect x="344.09" y="177.5" width="3.70" height="110.5" fill="#9B2C1F" opacity="0.88"><title>Ep 060: What is the gospel of the cross? (7,052 words)</title></rect>
+  <rect x="348.84" y="149.0" width="3.70" height="139.0" fill="#9B2C1F" opacity="0.88"><title>Ep 061: How are we crucified and dead with Christ part two (8,874 words)</title></rect>
+  <rect x="353.58" y="197.1" width="3.70" height="90.9" fill="#9B2C1F" opacity="0.88"><title>Ep 062: How are we crucified and dead with Christ part two (5,801 words)</title></rect>
+  <rect x="358.33" y="155.0" width="3.70" height="133.0" fill="#9B2C1F" opacity="0.88"><title>Ep 063: Jesus Christ is Grace (8,492 words)</title></rect>
+  <rect x="363.08" y="161.3" width="3.70" height="126.7" fill="#9B2C1F" opacity="0.88"><title>Ep 064: Jesus Christ is Grace part two (8,092 words)</title></rect>
+  <rect x="367.82" y="143.9" width="3.70" height="144.1" fill="#9B2C1F" opacity="0.88"><title>Ep 065: Jesus Christ is Grace part three (9,197 words)</title></rect>
+  <rect x="372.57" y="169.0" width="3.70" height="119.0" fill="#9B2C1F" opacity="0.88"><title>Ep 066: Jesus Christ is Grace part four (7,598 words)</title></rect>
+  <rect x="377.32" y="119.5" width="3.70" height="168.5" fill="#9B2C1F" opacity="0.88"><title>Ep 067: Jesus Christ is Grace part five (10,759 words)</title></rect>
+  <rect x="382.07" y="201.9" width="3.70" height="86.1" fill="#9B2C1F" opacity="0.88"><title>Ep 068: Does God harden our hearts? (5,496 words)</title></rect>
+  <rect x="386.81" y="203.8" width="3.70" height="84.2" fill="#9B2C1F" opacity="0.88"><title>Ep 069: Does God harden our heart part two (5,374 words)</title></rect>
+  <rect x="391.56" y="176.3" width="3.70" height="111.7" fill="#9B2C1F" opacity="0.88"><title>Ep 070: Who blinds our minds to the gospel of the cross (7,131 words)</title></rect>
+  <rect x="396.31" y="177.5" width="3.70" height="110.5" fill="#9B2C1F" opacity="0.88"><title>Ep 071: What is unbelief? (7,054 words)</title></rect>
+  <rect x="401.05" y="174.3" width="3.70" height="113.7" fill="#9B2C1F" opacity="0.88"><title>Ep 072: Jesus, the Messiah and the Holy Spirit in the Old Testament (7,261 words)</title></rect>
+  <rect x="405.80" y="219.0" width="3.70" height="69.0" fill="#9B2C1F" opacity="0.88"><title>Ep 073: Jesus and the Holy Ghost in the gospels (4,405 words)</title></rect>
+  <rect x="410.55" y="182.0" width="3.70" height="106.0" fill="#9B2C1F" opacity="0.88"><title>Ep 074: The risen Jesus and the Holy Ghost (6,767 words)</title></rect>
+  <rect x="415.30" y="164.3" width="3.70" height="123.7" fill="#9B2C1F" opacity="0.88"><title>Ep 075: Jesus is the treasure (7,896 words)</title></rect>
+  <rect x="420.04" y="137.7" width="3.70" height="150.3" fill="#9B2C1F" opacity="0.88"><title>Ep 076: The mystery of the Cross why was it hidden in the Hebrew scriptures? (9,598 words)</title></rect>
+  <rect x="424.79" y="218.9" width="3.70" height="69.1" fill="#9B2C1F" opacity="0.88"><title>Ep 077: Paul and the Gospel of the Cross (4,410 words)</title></rect>
+  <rect x="429.54" y="169.9" width="3.70" height="118.1" fill="#9B2C1F" opacity="0.88"><title>Ep 078: Paul crucified with Christ (7,537 words)</title></rect>
+  <rect x="434.29" y="192.2" width="3.70" height="95.8" fill="#9B2C1F" opacity="0.88"><title>Ep 079: They couldn’t kill Jesus if they tried, and they did try (6,118 words)</title></rect>
+  <rect x="439.03" y="157.1" width="3.70" height="130.9" fill="#9B2C1F" opacity="0.88"><title>Ep 080: He who knew no sin (8,354 words)</title></rect>
+  <rect x="443.78" y="153.1" width="3.70" height="134.9" fill="#9B2C1F" opacity="0.88"><title>Ep 081: What is the difference between eternal and immortal? (8,610 words)</title></rect>
+  <rect x="448.53" y="126.8" width="3.70" height="161.2" fill="#9B2C1F" opacity="0.88"><title>Ep 082: The Way the Truth and the Life (10,292 words)</title></rect>
+  <rect x="453.27" y="178.8" width="3.70" height="109.2" fill="#9B2C1F" opacity="0.88"><title>Ep 083: The Way the Truth and the Life part two (6,971 words)</title></rect>
+  <rect x="458.02" y="160.9" width="3.70" height="127.1" fill="#9B2C1F" opacity="0.88"><title>Ep 084: What is death (8,115 words)</title></rect>
+  <rect x="462.77" y="129.5" width="3.70" height="158.5" fill="#9B2C1F" opacity="0.88"><title>Ep 085: What is death part two (10,116 words)</title></rect>
+  <rect x="467.52" y="143.6" width="3.70" height="144.4" fill="#9B2C1F" opacity="0.88"><title>Ep 086: The Seed of the woman and the Gift of God (9,221 words)</title></rect>
+  <rect x="472.26" y="135.8" width="3.70" height="152.2" fill="#9B2C1F" opacity="0.88"><title>Ep 087: What is justification? (9,714 words)</title></rect>
+  <rect x="477.01" y="132.3" width="3.70" height="155.7" fill="#9B2C1F" opacity="0.88"><title>Ep 088: The blood of Christ (9,940 words)</title></rect>
+  <rect x="481.76" y="206.1" width="3.70" height="81.9" fill="#9B2C1F" opacity="0.88"><title>Ep 089: What is the Cross? (5,227 words)</title></rect>
+  <rect x="486.51" y="161.7" width="3.70" height="126.3" fill="#9B2C1F" opacity="0.88"><title>Ep 090: What does it mean to be in and with Christ? (8,063 words)</title></rect>
+  <rect x="491.25" y="183.4" width="3.70" height="104.6" fill="#9B2C1F" opacity="0.88"><title>Ep 091: What is corruption? (6,675 words)</title></rect>
+  <rect x="496.00" y="146.1" width="3.70" height="141.9" fill="#9B2C1F" opacity="0.88"><title>Ep 092: What is the similitude and form of God? (9,060 words)</title></rect>
+  <rect x="500.75" y="205.0" width="3.70" height="83.0" fill="#9B2C1F" opacity="0.88"><title>Ep 093: What does the word cup refer to in scripture? (5,301 words)</title></rect>
+  <rect x="505.49" y="193.3" width="3.70" height="94.7" fill="#9B2C1F" opacity="0.88"><title>Ep 094: The cup part two (6,047 words)</title></rect>
+  <rect x="510.24" y="164.3" width="3.70" height="123.7" fill="#7A6A5F" opacity="0.88"><title>Ep 095: God’s wrath (7,898 words)</title></rect>
+  <rect x="514.99" y="121.8" width="3.70" height="166.2" fill="#9B2C1F" opacity="0.88"><title>Ep 096: The wrath of God is separation from Christ (10,613 words)</title></rect>
+  <rect x="519.74" y="183.1" width="3.70" height="104.9" fill="#9B2C1F" opacity="0.88"><title>Ep 097: The introduction to the crucifixion part one (6,700 words)</title></rect>
+  <rect x="524.48" y="179.9" width="3.70" height="108.1" fill="#9B2C1F" opacity="0.88"><title>Ep 098: The introduction to the crucifixion part two (6,903 words)</title></rect>
+  <rect x="529.23" y="174.9" width="3.70" height="113.1" fill="#9B2C1F" opacity="0.88"><title>Ep 099: The victory song of Jesus, you have to hear this!!! Psalm 115 (7,223 words)</title></rect>
+  <rect x="533.98" y="186.5" width="3.70" height="101.5" fill="#9B2C1F" opacity="0.88"><title>Ep 100: The victory song of Jesus Psalm 116, part two (6,483 words)</title></rect>
+  <rect x="538.73" y="176.7" width="3.70" height="111.3" fill="#9B2C1F" opacity="0.88"><title>Ep 101: The victory song of Jesus, part three, Psalm 117 (7,107 words)</title></rect>
+  <rect x="543.47" y="161.1" width="3.70" height="126.9" fill="#9B2C1F" opacity="0.88"><title>Ep 102: The victory song of Jesus Psalm 118, part four (8,103 words)</title></rect>
+  <rect x="548.22" y="208.2" width="3.70" height="79.8" fill="#9B2C1F" opacity="0.88"><title>Ep 103: The curse and blessing in the garden of Eden (5,095 words)</title></rect>
+  <rect x="552.97" y="196.3" width="3.70" height="91.7" fill="#9B2C1F" opacity="0.88"><title>Ep 104: Genesis chapter 5, the birth of Noah (5,853 words)</title></rect>
+  <rect x="557.71" y="202.0" width="3.70" height="86.0" fill="#9B2C1F" opacity="0.88"><title>Ep 105: The seed of the Woman and the seed of Satan (5,491 words)</title></rect>
+  <rect x="562.46" y="243.8" width="3.70" height="44.2" fill="#9B2C1F" opacity="0.88"><title>Ep 106: The seed of the Woman and the seed of Satan part two (2,824 words)</title></rect>
+  <rect x="567.21" y="184.7" width="3.70" height="103.3" fill="#9B2C1F" opacity="0.88"><title>Ep 107: The keys of the house of David and of death and Hell (6,597 words)</title></rect>
+  <rect x="571.96" y="133.6" width="3.70" height="154.4" fill="#9B2C1F" opacity="0.88"><title>Ep 108: The devil and his angels, and false teaching in the church, Jude chapter 1 (9,856 words)</title></rect>
+  <rect x="576.70" y="182.4" width="3.70" height="105.6" fill="#9B2C1F" opacity="0.88"><title>Ep 109: Jesus and the demons (6,739 words)</title></rect>
+  <rect x="581.45" y="180.8" width="3.70" height="107.2" fill="#7A6A5F" opacity="0.88"><title>Ep 110: Jesus, our champion in the wilderness with the devil (6,841 words)</title></rect>
+  <rect x="586.20" y="191.8" width="3.70" height="96.2" fill="#9B2C1F" opacity="0.88"><title>Ep 111: Jesus, our champion part two (6,140 words)</title></rect>
+  <rect x="590.95" y="147.2" width="3.70" height="140.8" fill="#9B2C1F" opacity="0.88"><title>Ep 112: The great red Dragon, who is he in the Old Testament? (8,988 words)</title></rect>
+  <rect x="595.69" y="243.8" width="3.70" height="44.2" fill="#9B2C1F" opacity="0.88"><title>Ep 113: Drako the dragon (2,822 words)</title></rect>
+  <rect x="600.44" y="241.8" width="3.70" height="46.2" fill="#9B2C1F" opacity="0.88"><title>Ep 114: Drako the dragon part two (2,947 words)</title></rect>
+  <rect x="605.19" y="116.8" width="3.70" height="171.2" fill="#9B2C1F" opacity="0.88"><title>Ep 115: The old serpent from the beginning (10,931 words)</title></rect>
+  <rect x="609.93" y="149.1" width="3.70" height="138.9" fill="#9B2C1F" opacity="0.88"><title>Ep 116: Leviathan, the king of pride Job chapter 41 (8,867 words)</title></rect>
+  <rect x="614.68" y="178.7" width="3.70" height="109.3" fill="#9B2C1F" opacity="0.88"><title>Ep 117: The war of the lamb and the dragon (6,976 words)</title></rect>
+  <rect x="619.43" y="154.2" width="3.70" height="133.8" fill="#9B2C1F" opacity="0.88"><title>Ep 118: Chronology of the book of Ezekiel and the king  of Tyre (8,545 words)</title></rect>
+  <rect x="624.18" y="182.7" width="3.70" height="105.3" fill="#9B2C1F" opacity="0.88"><title>Ep 119: Ezekiel chapter 26, the devil says aha (6,725 words)</title></rect>
+  <rect x="628.92" y="194.2" width="3.70" height="93.8" fill="#9B2C1F" opacity="0.88"><title>Ep 120: The devil in his wisdom, meet Christ, who is wisdom on the cross, Ezekiel chapter 27 (5,987 words)</title></rect>
+  <rect x="633.67" y="167.9" width="3.70" height="120.1" fill="#9B2C1F" opacity="0.88"><title>Ep 121: The covering cherub versus the everlasting arms, Ezekiel chapter 28 (7,668 words)</title></rect>
+  <rect x="638.42" y="130.3" width="3.70" height="157.7" fill="#9B2C1F" opacity="0.88"><title>Ep 122: Who is Jesus and why did Jesus have to die? (10,071 words)</title></rect>
+  <rect x="643.16" y="154.1" width="3.70" height="133.9" fill="#9B2C1F" opacity="0.88"><title>Ep 123: The dragon and the Messiah, Ezekiel chapter 29 (8,549 words)</title></rect>
+  <rect x="647.91" y="118.1" width="3.70" height="169.9" fill="#9B2C1F" opacity="0.88"><title>Ep 124: What is Man that thou art mindful of him? (10,849 words)</title></rect>
+  <rect x="652.66" y="208.5" width="3.70" height="79.5" fill="#9B2C1F" opacity="0.88"><title>Ep 125: Crucified with Christ (5,073 words)</title></rect>
+  <rect x="657.41" y="130.4" width="3.70" height="157.6" fill="#9B2C1F" opacity="0.88"><title>Ep 126: What is the true gospel of Christ? (10,061 words)</title></rect>
+  <rect x="662.15" y="107.2" width="3.70" height="180.8" fill="#9B2C1F" opacity="0.88"><title>Ep 127: How to know, and do, and teach the Gospel of Christ (11,545 words)</title></rect>
+  <rect x="666.90" y="84.0" width="3.70" height="204.0" fill="#9B2C1F" opacity="0.88"><title>Ep 128: Living the Gospel of Christ, part two (13,024 words)</title></rect>
+  <rect x="671.65" y="171.9" width="3.70" height="116.1" fill="#9B2C1F" opacity="0.88"><title>Ep 129: Ezekiel chapter 30 and the mark of the beast 666 (7,412 words)</title></rect>
+  <rect x="676.40" y="152.1" width="3.70" height="135.9" fill="#9B2C1F" opacity="0.88"><title>Ep 130: What is worship and how are we supposed to worship? (8,674 words)</title></rect>
+  <rect x="681.14" y="218.8" width="3.70" height="69.2" fill="#9B2C1F" opacity="0.88"><title>Ep 131: Wake up, pay attention to what’s happening (4,417 words)</title></rect>
+  <rect x="685.89" y="124.6" width="3.70" height="163.4" fill="#9B2C1F" opacity="0.88"><title>Ep 132: Christ crucified Matthew chapter 27 (10,432 words)</title></rect>
+  <rect x="690.64" y="171.8" width="3.70" height="116.2" fill="#9B2C1F" opacity="0.88"><title>Ep 133: Christ crucified, Mark chapter 15 (7,416 words)</title></rect>
+  <rect x="695.38" y="194.8" width="3.70" height="93.2" fill="#9B2C1F" opacity="0.88"><title>Ep 134: The New Testament predates the Old Testament, Luke chapter 23 (5,947 words)</title></rect>
+  <rect x="700.13" y="148.3" width="3.70" height="139.7" fill="#9B2C1F" opacity="0.88"><title>Ep 135: Christ crucified John chapter 19 (8,922 words)</title></rect>
+  <rect x="704.88" y="185.6" width="3.70" height="102.4" fill="#9B2C1F" opacity="0.88"><title>Ep 136: Jesus is a gardener in a garden (6,540 words)</title></rect>
+  <rect x="709.63" y="170.6" width="3.70" height="117.4" fill="#9B2C1F" opacity="0.88"><title>Ep 137: The miracle of the Hebrew Bible, Old Testament (7,494 words)</title></rect>
+  <rect x="714.37" y="218.3" width="3.70" height="69.7" fill="#9B2C1F" opacity="0.88"><title>Ep 138: The book of the prophet Hosea, a book like no other (4,447 words)</title></rect>
+  <rect x="719.12" y="162.2" width="3.70" height="125.8" fill="#9B2C1F" opacity="0.88"><title>Ep 139: Hosea chapter 1, the Gospel in the Old Testament (8,033 words)</title></rect>
+  <rect x="723.87" y="205.1" width="3.70" height="82.9" fill="#9B2C1F" opacity="0.88"><title>Ep 140: Hosea chapter 2 and 3 the Lord God as the bridegroom (5,293 words)</title></rect>
+  <rect x="728.62" y="140.3" width="3.70" height="147.7" fill="#9B2C1F" opacity="0.88"><title>Ep 141: Hosea chapter 4, 5, and 6, Ephraim the prodigal son (9,429 words)</title></rect>
+  <rect x="733.36" y="188.0" width="3.70" height="100.0" fill="#9B2C1F" opacity="0.88"><title>Ep 142: Hosea chapters 7-10 Bethel vs Beth-Aven (6,382 words)</title></rect>
+  <rect x="738.11" y="156.0" width="3.70" height="132.0" fill="#9B2C1F" opacity="0.88"><title>Ep 143: Hosea chapter 11 and 12 the Trinity in Hosea (8,429 words)</title></rect>
+  <rect x="742.86" y="199.9" width="3.70" height="88.1" fill="#9B2C1F" opacity="0.88"><title>Ep 144: Hosea chapter 13 Jesus destroys death by dying (5,625 words)</title></rect>
+  <rect x="747.60" y="230.7" width="3.70" height="57.3" fill="#9B2C1F" opacity="0.88"><title>Ep 145: Hosea chapter 14 the prodigal son returns to the Father’s house (3,658 words)</title></rect>
+  <rect x="752.35" y="154.8" width="3.70" height="133.2" fill="#9B2C1F" opacity="0.88"><title>Ep 146: The Bible current events and World War III (8,503 words)</title></rect>
+  <rect x="757.10" y="142.2" width="3.70" height="145.8" fill="#9B2C1F" opacity="0.88"><title>Ep 147: The prophet Hosea in the New Testament (9,310 words)</title></rect>
+  <rect x="761.85" y="158.8" width="3.70" height="129.2" fill="#9B2C1F" opacity="0.88"><title>Ep 148: Romans, chapter 9, who is Israel? (8,246 words)</title></rect>
+  <rect x="766.59" y="171.7" width="3.70" height="116.3" fill="#9B2C1F" opacity="0.88"><title>Ep 149: Romans chapter 10, how Israel is saved (7,424 words)</title></rect>
+  <rect x="771.34" y="167.0" width="3.70" height="121.0" fill="#9B2C1F" opacity="0.88"><title>Ep 150: Romans, chapter 11, the tree of life (7,723 words)</title></rect>
+  <rect x="776.09" y="168.9" width="3.70" height="119.1" fill="#9B2C1F" opacity="0.88"><title>Ep 151: All Israel saved (7,604 words)</title></rect>
+  <rect x="780.84" y="166.1" width="3.70" height="121.9" fill="#9B2C1F" opacity="0.88"><title>Ep 152: AI and the image of the beast Revelation chapter 13 (7,784 words)</title></rect>
+  <rect x="785.58" y="196.2" width="3.70" height="91.8" fill="#9B2C1F" opacity="0.88"><title>Ep 153: The two false Messiah’s, Christianity, Judaism, and Islam (5,862 words)</title></rect>
+  <rect x="790.33" y="164.0" width="3.70" height="124.0" fill="#9B2C1F" opacity="0.88"><title>Ep 154: What is the head covering? (7,914 words)</title></rect>
+  <rect x="795.08" y="204.9" width="3.70" height="83.1" fill="#9B2C1F" opacity="0.88"><title>Ep 155: What is Truth, the Truth is not common sense (5,306 words)</title></rect>
+  <rect x="799.82" y="181.8" width="3.70" height="106.2" fill="#9B2C1F" opacity="0.88"><title>Ep 156: Zachariah chapter 1, the angel of the Lord and the Carpenter (6,781 words)</title></rect>
+  <rect x="804.57" y="168.4" width="3.70" height="119.6" fill="#9B2C1F" opacity="0.88"><title>Ep 157: Zachariah chapter 2, Jehovah sends Jehovah (7,635 words)</title></rect>
+  <rect x="809.32" y="139.9" width="3.70" height="148.1" fill="#9B2C1F" opacity="0.88"><title>Ep 158: Zachariah chapter 3, the Branch the Christ (9,454 words)</title></rect>
+  <rect x="814.07" y="199.3" width="3.70" height="88.7" fill="#9B2C1F" opacity="0.88"><title>Ep 159: Zachariah chapter 4, the two anointed ones, the two witnesses (5,666 words)</title></rect>
+  <rect x="818.81" y="158.1" width="3.70" height="129.9" fill="#9B2C1F" opacity="0.88"><title>Ep 160: Zachariah chapter 5, the Devil’s house in Shinar (8,294 words)</title></rect>
+  <rect x="823.56" y="179.4" width="3.70" height="108.6" fill="#9B2C1F" opacity="0.88"><title>Ep 161: Zachariah chapter 6, Behold the Man (6,934 words)</title></rect>
+  <rect x="828.31" y="153.6" width="3.70" height="134.4" fill="#9B2C1F" opacity="0.88"><title>Ep 162: Zachariah chapter 7 and 8, what and who is Zion? (8,580 words)</title></rect>
+  <rect x="833.05" y="203.1" width="3.70" height="84.9" fill="#9B2C1F" opacity="0.88"><title>Ep 163: Zachariah chapter 9, behold the King (5,423 words)</title></rect>
+  <rect x="837.80" y="176.6" width="3.70" height="111.4" fill="#9B2C1F" opacity="0.88"><title>Ep 164: Zachariah chapter 10, the Good Shepherd and the second Exodus (7,114 words)</title></rect>
+  <rect x="842.55" y="191.2" width="3.70" height="96.8" fill="#9B2C1F" opacity="0.88"><title>Ep 165: Zachariah chapter 11, the Idol Shepherd, the Beast (6,178 words)</title></rect>
+  <rect x="847.30" y="165.3" width="3.70" height="122.7" fill="#9B2C1F" opacity="0.88"><title>Ep 166: The prophets, Daniel and Zachariah, who is the antichrist and where does he come from? (7,833 words)</title></rect>
+  <rect x="852.04" y="141.2" width="3.70" height="146.8" fill="#9B2C1F" opacity="0.88"><title>Ep 167: First Corinthians chapter 13, who and what is Charity (9,375 words)</title></rect>
+  <rect x="856.79" y="197.2" width="3.70" height="90.8" fill="#9B2C1F" opacity="0.88"><title>Ep 168: Micah chapter 4, the tower of the flock, the Lamb of God (5,797 words)</title></rect>
+  <rect x="861.54" y="242.2" width="3.70" height="45.8" fill="#9B2C1F" opacity="0.88"><title>Ep 169: Micah chapter 5, the tower of the flock, the Lamb of God (2,924 words)</title></rect>
+  <rect x="866.29" y="182.6" width="3.70" height="105.4" fill="#9B2C1F" opacity="0.88"><title>Ep 170: Luke chapter 2, the birth of the Lamb of God (6,731 words)</title></rect>
+  <rect x="871.03" y="145.1" width="3.70" height="142.9" fill="#9B2C1F" opacity="0.88"><title>Ep 171: Micah chapter 4 and 5, the Man Jesus (9,120 words)</title></rect>
+  <rect x="875.78" y="172.6" width="3.70" height="115.4" fill="#9B2C1F" opacity="0.88"><title>Ep 172: Zachariah chapter 12, Jehovah is pierced (7,369 words)</title></rect>
+  <rect x="880.53" y="182.3" width="3.70" height="105.7" fill="#9B2C1F" opacity="0.88"><title>Ep 173: Zachariah chapter 13, smite the Shepherd (6,749 words)</title></rect>
+  <rect x="885.27" y="152.3" width="3.70" height="135.7" fill="#9B2C1F" opacity="0.88"><title>Ep 174: Idolatry in the Nazarene Church (8,663 words)</title></rect>
+  <rect x="890.02" y="192.5" width="3.70" height="95.5" fill="#9B2C1F" opacity="0.88"><title>Ep 175: Zachariah chapter 14, the return of the King (6,096 words)</title></rect>
+  <rect x="894.77" y="191.2" width="3.70" height="96.8" fill="#9B2C1F" opacity="0.88"><title>Ep 176: Was Jesus born as God? (6,183 words)</title></rect>
+  <rect x="899.52" y="157.7" width="3.70" height="130.3" fill="#9B2C1F" opacity="0.88"><title>Ep 177: The worth of Jesus, the Christ, the answer is at the end of the recording (8,319 words)</title></rect>
+  <rect x="904.26" y="127.6" width="3.70" height="160.4" fill="#9B2C1F" opacity="0.88"><title>Ep 178: The Dayspring from on high, the bright and MorningStar (10,240 words)</title></rect>
+  <rect x="909.01" y="171.8" width="3.70" height="116.2" fill="#9B2C1F" opacity="0.88"><title>Ep 179: Jesus at the age of 12 (7,421 words)</title></rect>
+  <rect x="913.76" y="189.3" width="3.70" height="98.7" fill="#9B2C1F" opacity="0.88"><title>Ep 180: Jesus at the age of 20, and his baptism in the gospel of Matthew (6,304 words)</title></rect>
+  <rect x="918.51" y="208.2" width="3.70" height="79.8" fill="#9B2C1F" opacity="0.88"><title>Ep 181: The baptism of Jesus in the gospel of Mark, and Luke (5,094 words)</title></rect>
+  <rect x="923.25" y="168.5" width="3.70" height="119.5" fill="#9B2C1F" opacity="0.88"><title>Ep 182: Jesus at the age of 30, his baptism in the gospel of John (7,630 words)</title></rect>
   <text x="64.0" y="320" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#645C54">Ep 001</text>
-  <text x="231.9" y="320" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#645C54">Ep 035</text>
-  <text x="404.7" y="320" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#645C54">Ep 070</text>
-  <text x="577.5" y="320" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#645C54">Ep 105</text>
-  <text x="750.3" y="320" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#645C54">Ep 140</text>
-  <text x="923.1" y="320" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#645C54">Ep 175</text>
+  <text x="234.9" y="320" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#645C54">Ep 037</text>
+  <text x="405.8" y="320" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#645C54">Ep 073</text>
+  <text x="581.5" y="320" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#645C54">Ep 110</text>
+  <text x="752.4" y="320" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#645C54">Ep 146</text>
+  <text x="923.3" y="320" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="11" fill="#645C54">Ep 182</text>
   <rect x="740" y="48" width="12" height="12" rx="2" fill="#5E534A"/>  <text x="758" y="59" font-family="-apple-system, sans-serif" font-size="12" fill="#2A2520">Season 1</text>  <rect x="832" y="48" width="12" height="12" rx="2" fill="#9B2C1F"/>  <text x="850" y="59" font-family="-apple-system, sans-serif" font-size="12" fill="#2A2520">Season 2</text>
 </svg>
